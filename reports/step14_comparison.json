@@ -1,0 +1,179 @@
+{
+  "dataset": "data/evaluation/realworld_validation.csv",
+  "total_samples": 198,
+  "model_v2": {
+    "metrics": {
+      "accuracy": 0.9242,
+      "precision": 0.9126,
+      "recall": 0.94,
+      "f1_score": 0.9261,
+      "tp": 94,
+      "tn": 89,
+      "fp": 9,
+      "fn": 6
+    },
+    "false_positives": [
+      {
+        "sample_id": 24,
+        "category": "Hard Legitimate",
+        "source_type": "human_curated",
+        "text": "Bank 2FA Code: 849201 is your one-time password for online wire transfer verification.",
+        "risk_score_pct": 97.34
+      },
+      {
+        "sample_id": 51,
+        "category": "Hard Legitimate",
+        "source_type": "human_curated",
+        "text": "Twitter/X Code: 849201 is your single-use authentication code for X account sign-in.",
+        "risk_score_pct": 74.59
+      },
+      {
+        "sample_id": 59,
+        "category": "Billing Receipts",
+        "source_type": "human_curated",
+        "text": "Receipt for your monthly cloud hosting subscription: $69.00. Thank you for choosing CloudTech.",
+        "risk_score_pct": 63.85
+      },
+      {
+        "sample_id": 95,
+        "category": "Hard Legitimate",
+        "source_type": "human_curated",
+        "text": "PayPal Security Code: 948201 is your PayPal security passcode for instant verification.",
+        "risk_score_pct": 90.92
+      },
+      {
+        "sample_id": 116,
+        "category": "Hard Legitimate",
+        "source_type": "human_curated",
+        "text": "Apple ID Verification: Your verification code is 194820. Enter code to complete sign-in.",
+        "risk_score_pct": 87.17
+      },
+      {
+        "sample_id": 129,
+        "category": "Billing Receipts",
+        "source_type": "human_curated",
+        "text": "GitHub Invoice: Monthly organization plan ($21.00) processed. Download PDF invoice at https://github.com/organizations/billing",
+        "risk_score_pct": 85.07
+      },
+      {
+        "sample_id": 141,
+        "category": "Hard Legitimate",
+        "source_type": "public_dataset",
+        "text": "WhatsApp Code: Your WhatsApp verification code is 849-201. Keep this code secret.",
+        "risk_score_pct": 71.79
+      },
+      {
+        "sample_id": 159,
+        "category": "Event Invites",
+        "source_type": "human_curated",
+        "text": "Luma Event Invite: Invited to AI Founders Meetup. RSVP at https://lu.ma/ai-founders-2026",
+        "risk_score_pct": 61.18
+      },
+      {
+        "sample_id": 178,
+        "category": "Hard Legitimate",
+        "source_type": "public_dataset",
+        "text": "LinkedIn Security: 194820 is your verification PIN for mobile app authentication.",
+        "risk_score_pct": 98.67
+      }
+    ],
+    "false_negatives": [
+      {
+        "sample_id": 1,
+        "category": "URL-less Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "Important Notice: Unpaid vendor invoice #84920 of $589.99 is past due. Please process wire payment to avoid collection action.",
+        "risk_score_pct": 46.3
+      },
+      {
+        "sample_id": 20,
+        "category": "Generic Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "Urgent Customer Notice: Your monthly account statement is ready for review. Access your secure inbox to view.",
+        "risk_score_pct": 31.96
+      },
+      {
+        "sample_id": 31,
+        "category": "URL-less Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "Notice: Your annual membership subscription has expired. Please log in to your account management portal to update billing.",
+        "risk_score_pct": 44.85
+      },
+      {
+        "sample_id": 53,
+        "category": "URL-less Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "IT Support Alert: VPN connection credentials must be updated before this Friday to maintain remote network access.",
+        "risk_score_pct": 45.83
+      },
+      {
+        "sample_id": 98,
+        "category": "URL-less Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "Payroll Alert: Direct deposit routing error detected for salary distribution. Please contact HR or submit updated bank routing info to payroll.",
+        "risk_score_pct": 46.56
+      },
+      {
+        "sample_id": 143,
+        "category": "Generic Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "Action required regarding your user account profile. Visit the help desk website for more information.",
+        "risk_score_pct": 32.18
+      }
+    ]
+  },
+  "model_v3": {
+    "metrics": {
+      "accuracy": 0.9798,
+      "precision": 0.98,
+      "recall": 0.98,
+      "f1_score": 0.98,
+      "tp": 98,
+      "tn": 96,
+      "fp": 2,
+      "fn": 2
+    },
+    "false_positives": [
+      {
+        "sample_id": 24,
+        "category": "Hard Legitimate",
+        "source_type": "human_curated",
+        "text": "Bank 2FA Code: 849201 is your one-time password for online wire transfer verification.",
+        "risk_score_pct": 56.11
+      },
+      {
+        "sample_id": 129,
+        "category": "Billing Receipts",
+        "source_type": "human_curated",
+        "text": "GitHub Invoice: Monthly organization plan ($21.00) processed. Download PDF invoice at https://github.com/organizations/billing",
+        "risk_score_pct": 81.49
+      }
+    ],
+    "false_negatives": [
+      {
+        "sample_id": 20,
+        "category": "Generic Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "Urgent Customer Notice: Your monthly account statement is ready for review. Access your secure inbox to view.",
+        "risk_score_pct": 35.07
+      },
+      {
+        "sample_id": 127,
+        "category": "Obfuscated Phishing",
+        "source_type": "synthetic_adversarial",
+        "text": "ALERT: Password reset requested! If not you, block request at h.t.t.p://block-password-reset-now.net",
+        "risk_score_pct": 11.79
+      }
+    ]
+  },
+  "delta": {
+    "accuracy_change": 0.0556,
+    "precision_change": 0.0674,
+    "recall_change": 0.04,
+    "f1_change": 0.0539,
+    "fp_change": -7,
+    "fn_change": -4
+  },
+  "verdict": "A. Model v3 replaces v2",
+  "decision_reason": "Model v3 significantly improved real-world F1-score and reduced false positives without degrading recall."
+}

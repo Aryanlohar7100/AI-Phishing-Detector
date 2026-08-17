@@ -1,0 +1,36 @@
+{
+  "model_version": "v3",
+  "model_filename": "models/phishing_model_v3.joblib",
+  "vectorizer_filename": "models/tfidf_vectorizer_v3.joblib",
+  "training_dataset": "data/raw/emails_v3.csv",
+  "training_sample_count": 637,
+  "feature_dimensions": 1044,
+  "heuristic_features_count": 44,
+  "decision_threshold": 0.5,
+  "realworld_validation_metrics": {
+    "accuracy": 0.9798,
+    "precision": 0.98,
+    "recall": 0.98,
+    "f1_score": 0.98,
+    "tp": 98,
+    "tn": 96,
+    "fp": 2,
+    "fn": 2
+  },
+  "step15_adversarial_metrics": {
+    "accuracy": 0.975,
+    "precision": 0.9524,
+    "recall": 1.0,
+    "f1_score": 0.9756,
+    "tp": 20,
+    "tn": 19,
+    "fp": 1,
+    "fn": 0
+  },
+  "known_limitations": [
+    "Extremely subtle neutral generic statements without any threat language or URLs may require user context.",
+    "HTTPS links on newly registered non-brand domains require active reputation lookup beyond offline heuristics."
+  ],
+  "decision_verdict": "FINAL PRODUCTION CANDIDATE APPROVED",
+  "timestamp": "2026-08-17T20:42:44.157052"
+}

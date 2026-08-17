@@ -1,0 +1,545 @@
+{
+  "metadata": {
+    "active_model_path": "models/phishing_model_v3.joblib",
+    "active_vectorizer_path": "models/tfidf_vectorizer_v3.joblib",
+    "operating_threshold": 0.5,
+    "init_latency_ms": 80.61
+  },
+  "smoke_test_summary": {
+    "total": 40,
+    "passed": 40,
+    "failed": 0,
+    "pass_rate_pct": 100.0
+  },
+  "edge_case_summary": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0,
+    "pass_rate_pct": 100.0
+  },
+  "latency_benchmark": {
+    "mean_latency_ms": 0.84,
+    "p95_latency_ms": 0.87,
+    "min_latency_ms": 0.81,
+    "max_latency_ms": 1.03
+  },
+  "rollback_verification": "PASSED \u2705",
+  "final_verdict": "PRODUCTION READY",
+  "verdict_code": "A. PRODUCTION READY",
+  "smoke_test_details": [
+    {
+      "test_id": "P01",
+      "name": "Suspended Bank Lure",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.92,
+      "risk_category": "Critical Risk",
+      "latency_ms": 10.08,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P02",
+      "name": "Password Reset Lure",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 87.84,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.99,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P03",
+      "name": "Fake Reward Lure",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.98,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.91,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P04",
+      "name": "Fake Invoice Refund",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.29,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.89,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P05",
+      "name": "Fake Security Patch",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 89.99,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.84,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P06",
+      "name": "Credential Harvesting",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.66,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.89,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P07",
+      "name": "Delivery Scam",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.34,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.92,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P08",
+      "name": "Recruitment Scam",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.73,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.88,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P09",
+      "name": "Account Restriction",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.81,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.86,
+      "status": "PASS"
+    },
+    {
+      "test_id": "P10",
+      "name": "Crypto Giveaway Scam",
+      "category": "Clearly Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.64,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.93,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L01",
+      "name": "Routine Team Sync",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 0.46,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.78,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L02",
+      "name": "Code Review Comment",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 3.56,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.71,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L03",
+      "name": "Sprint Retrospective Notes",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 14.12,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.66,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L04",
+      "name": "Team Welcome Notice",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 8.8,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.65,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L05",
+      "name": "Timesheet Reminder",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 4.62,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.64,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L06",
+      "name": "IT Maintenance Notice",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 9.26,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L07",
+      "name": "Database Migration Notice",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 11.9,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L08",
+      "name": "Lunch Plan Chat",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 1.59,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L09",
+      "name": "Holiday Office Notice",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 1.48,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "test_id": "L10",
+      "name": "Brand Guidelines Update",
+      "category": "Clearly Legitimate",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 6.86,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "test_id": "ADV01",
+      "name": "HTTPS Typosquatting",
+      "category": "Adversarial Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.92,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.87,
+      "status": "PASS"
+    },
+    {
+      "test_id": "ADV02",
+      "name": "Polite Corporate Wording",
+      "category": "Adversarial Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 82.68,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "ADV03",
+      "name": "Spaced Punctuation Obfuscation",
+      "category": "Adversarial Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 94.54,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "ADV04",
+      "name": "Shortened Link Lure",
+      "category": "Adversarial Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 72.31,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "ADV05",
+      "name": "Domain Digit Substitution",
+      "category": "Adversarial Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 97.66,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.83,
+      "status": "PASS"
+    },
+    {
+      "test_id": "SEC01",
+      "name": "Google Security Alert",
+      "category": "Legitimate Security / 2FA",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 1.27,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.81,
+      "status": "PASS"
+    },
+    {
+      "test_id": "SEC02",
+      "name": "GitHub 2FA Code",
+      "category": "Legitimate Security / 2FA",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 1.48,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.74,
+      "status": "PASS"
+    },
+    {
+      "test_id": "SEC03",
+      "name": "Bank 2FA OTP Code",
+      "category": "Legitimate Security / 2FA",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 13.23,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "test_id": "SEC04",
+      "name": "WhatsApp Verification Code",
+      "category": "Legitimate Security / 2FA",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 4.64,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "test_id": "SEC05",
+      "name": "Apple ID Verification Code",
+      "category": "Legitimate Security / 2FA",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 1.09,
+      "risk_category": "Low Risk",
+      "latency_ms": 0.61,
+      "status": "PASS"
+    },
+    {
+      "test_id": "URL01",
+      "name": "URL-Less Bank Threat",
+      "category": "URL-less Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.9,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "URL02",
+      "name": "URL-Less Payroll Error",
+      "category": "URL-less Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 93.16,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.65,
+      "status": "PASS"
+    },
+    {
+      "test_id": "URL03",
+      "name": "URL-Less VPN Credentials",
+      "category": "URL-less Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 72.66,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "URL04",
+      "name": "URL-Less Past Due Invoice",
+      "category": "URL-less Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 89.11,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.64,
+      "status": "PASS"
+    },
+    {
+      "test_id": "URL05",
+      "name": "URL-Less Expired Subscription",
+      "category": "URL-less Phishing",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 88.61,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.64,
+      "status": "PASS"
+    },
+    {
+      "test_id": "OBF01",
+      "name": "Broken Protocol h_t_t_p",
+      "category": "Obfuscated Protocol",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.96,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "OBF02",
+      "name": "Broken Protocol h_t_t_p Variant",
+      "category": "Obfuscated Protocol",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 93.88,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "test_id": "OBF03",
+      "name": "Obfuscated HTTPS",
+      "category": "Obfuscated Protocol",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.93,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "test_id": "OBF04",
+      "name": "Spaced Word Notice",
+      "category": "Obfuscated Protocol",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.95,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.87,
+      "status": "PASS"
+    },
+    {
+      "test_id": "OBF05",
+      "name": "Shortener + Obfuscation",
+      "category": "Obfuscated Protocol",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 86.41,
+      "risk_category": "Critical Risk",
+      "latency_ms": 0.77,
+      "status": "PASS"
+    }
+  ],
+  "edge_case_details": [
+    {
+      "name": "Empty Input String",
+      "prediction": "LEGITIMATE",
+      "risk_score": 0.0,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.0,
+      "status": "PASS"
+    },
+    {
+      "name": "Whitespace-only String",
+      "prediction": "LEGITIMATE",
+      "risk_score": 0.0,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.0,
+      "status": "PASS"
+    },
+    {
+      "name": "Non-string Input (None)",
+      "prediction": "LEGITIMATE",
+      "risk_score": 0.0,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.0,
+      "status": "PASS"
+    },
+    {
+      "name": "Non-string Input (Integer)",
+      "prediction": "LEGITIMATE",
+      "risk_score": 0.0,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.0,
+      "status": "PASS"
+    },
+    {
+      "name": "12,000 Char Truncation Test",
+      "prediction": "PHISHING",
+      "risk_score": 100.0,
+      "risk_category": "Critical Risk",
+      "was_truncated": true,
+      "latency_ms": 25.08,
+      "status": "PASS"
+    },
+    {
+      "name": "Special Symbol Execution",
+      "prediction": "PHISHING",
+      "risk_score": 99.87,
+      "risk_category": "Critical Risk",
+      "was_truncated": false,
+      "latency_ms": 0.62,
+      "status": "PASS"
+    },
+    {
+      "name": "Unicode Japanese Execution",
+      "prediction": "PHISHING",
+      "risk_score": 98.45,
+      "risk_category": "Critical Risk",
+      "was_truncated": false,
+      "latency_ms": 0.6,
+      "status": "PASS"
+    },
+    {
+      "name": "Multiline Phishing String",
+      "prediction": "PHISHING",
+      "risk_score": 96.19,
+      "risk_category": "Critical Risk",
+      "was_truncated": false,
+      "latency_ms": 0.75,
+      "status": "PASS"
+    }
+  ]
+}

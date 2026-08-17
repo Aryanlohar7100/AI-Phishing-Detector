@@ -1,0 +1,2240 @@
+{
+  "metadata": {
+    "total_realworld_samples": 198,
+    "phishing_samples": 100,
+    "legitimate_samples": 98,
+    "default_threshold": 0.5
+  },
+  "realworld_metrics": {
+    "accuracy": 0.9242,
+    "precision": 0.9126,
+    "recall": 0.94,
+    "f1_score": 0.9261,
+    "tp": 94,
+    "tn": 89,
+    "fp": 9,
+    "fn": 6
+  },
+  "source_metrics": {
+    "synthetic_adversarial": {
+      "total": 42,
+      "passed": 36,
+      "failed": 6,
+      "accuracy": 0.8571,
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1_score": 0.9231
+    },
+    "human_curated": {
+      "total": 126,
+      "passed": 119,
+      "failed": 7,
+      "accuracy": 0.9444,
+      "precision": 0.8679,
+      "recall": 1.0,
+      "f1_score": 0.9293
+    },
+    "public_dataset": {
+      "total": 30,
+      "passed": 28,
+      "failed": 2,
+      "accuracy": 0.9333,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1_score": 0.9231
+    }
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.3,
+      "accuracy": 0.899,
+      "precision": 0.8333,
+      "recall": 1.0,
+      "f1_score": 0.9091,
+      "fp": 20,
+      "fn": 0,
+      "tp": 100,
+      "tn": 78
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.9242,
+      "precision": 0.8829,
+      "recall": 0.98,
+      "f1_score": 0.9289,
+      "fp": 13,
+      "fn": 2,
+      "tp": 98,
+      "tn": 85
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.9242,
+      "precision": 0.9126,
+      "recall": 0.94,
+      "f1_score": 0.9261,
+      "fp": 9,
+      "fn": 6,
+      "tp": 94,
+      "tn": 89
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.9192,
+      "precision": 0.9118,
+      "recall": 0.93,
+      "f1_score": 0.9208,
+      "fp": 9,
+      "fn": 7,
+      "tp": 93,
+      "tn": 89
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.9192,
+      "precision": 0.9286,
+      "recall": 0.91,
+      "f1_score": 0.9192,
+      "fp": 7,
+      "fn": 9,
+      "tp": 91,
+      "tn": 91
+    }
+  ],
+  "false_positives": [
+    {
+      "sample_id": 24,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Bank 2FA Code: 849201 is your one-time password for online wire transfer verification.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 97.34,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 51,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Twitter/X Code: 849201 is your single-use authentication code for X account sign-in.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 74.59,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 59,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Receipt for your monthly cloud hosting subscription: $69.00. Thank you for choosing CloudTech.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 63.85,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 95,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "PayPal Security Code: 948201 is your PayPal security passcode for instant verification.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 90.92,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 116,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Apple ID Verification: Your verification code is 194820. Enter code to complete sign-in.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 87.17,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 129,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "GitHub Invoice: Monthly organization plan ($21.00) processed. Download PDF invoice at https://github.com/organizations/billing",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 85.07,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 141,
+      "category": "Hard Legitimate",
+      "source_type": "public_dataset",
+      "text": "WhatsApp Code: Your WhatsApp verification code is 849-201. Keep this code secret.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 71.79,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 159,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "Luma Event Invite: Invited to AI Founders Meetup. RSVP at https://lu.ma/ai-founders-2026",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 61.18,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 178,
+      "category": "Hard Legitimate",
+      "source_type": "public_dataset",
+      "text": "LinkedIn Security: 194820 is your verification PIN for mobile app authentication.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 98.67,
+      "status": "FAIL"
+    }
+  ],
+  "false_negatives": [
+    {
+      "sample_id": 1,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Important Notice: Unpaid vendor invoice #84920 of $589.99 is past due. Please process wire payment to avoid collection action.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 46.3,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 20,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Urgent Customer Notice: Your monthly account statement is ready for review. Access your secure inbox to view.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 31.96,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 31,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Notice: Your annual membership subscription has expired. Please log in to your account management portal to update billing.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 44.85,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 53,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "IT Support Alert: VPN connection credentials must be updated before this Friday to maintain remote network access.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 45.83,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 98,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Payroll Alert: Direct deposit routing error detected for salary distribution. Please contact HR or submit updated bank routing info to payroll.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 46.56,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 143,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Action required regarding your user account profile. Visit the help desk website for more information.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 32.18,
+      "status": "FAIL"
+    }
+  ],
+  "sample_records": [
+    {
+      "sample_id": 1,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Important Notice: Unpaid vendor invoice #84920 of $589.99 is past due. Please process wire payment to avoid collection action.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 46.3,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 2,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "Slack Security Audit: A new session started from Linux in Austin, TX. View active sessions at https://slack.com/account/logs",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.04,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 3,
+      "category": "Financial Fraud",
+      "source_type": "public_dataset",
+      "text": "Xero Accounting Notice: Overdue billing notice for order #84920 ($512.00). Settle invoice online: http://xero-pay-invoice.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 4,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "FedEx Express Notice: Package delivered at front porch. View proof of delivery photo at https://www.fedex.com/apps/fedextrack",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.93,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 5,
+      "category": "Corporate HR",
+      "source_type": "human_curated",
+      "text": "Company IT Notice: Primary VPN gateway maintenance complete. No further action required for staff.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 42.23,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 6,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "Robinhood Tax Document: 1099 annual tax statement is ready for download at https://robinhood.com/documents",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 7.62,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 7,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "USPS Tracking Update: Package #9482019482 is out for delivery today by 3:00 PM. Track at https://tools.usps.com/go/TrackConfirmAction",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.84,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 8,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "USPS Redelivery Alert: Package #9482019482 could not be delivered due to incomplete street address. Pay $2.99 redelivery fee: http://usps-redelivery-address-update.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.81,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 9,
+      "category": "Financial Fraud",
+      "source_type": "synthetic_adversarial",
+      "text": "Coinbase Alert: Crypto withdrawal request for 0.15 BTC ($9,200.00) initiated. If unauthorized, stop transaction: http://coinbase-cancel-withdraw.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.76,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 10,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Cloudflare Notice: Domain renewal for mytechsite.com ($14.00/yr) completed. Manage at https://dash.cloudflare.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 8.98,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 11,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Thank you for your purchase at TechBooks! Order #94820 shipped and expected by Thursday.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 10.54,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 12,
+      "category": "Financial Fraud",
+      "source_type": "human_curated",
+      "text": "Square Invoice: Payment request for $215.00 from Apex Consultants is ready. Settle payment online: http://square-invoice-pay.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.94,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 13,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Netflix Billing Alert: Subscription payment declined. Update card details at https://netfl1x-billing-portal-update.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 14,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Facebook Security Alert: Password change requested from unrecognised device. Cancel request at https://faceb00k-security-appeal-center.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.01,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 15,
+      "category": "Security Notifications",
+      "source_type": "public_dataset",
+      "text": "Okta Verification Notice: MFA factor OKTA Verify added to your account profile. View at https://company.okta.com/enduser/settings",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 33.02,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 16,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "Voicemail Notification: You received 1 encrypted audio message from VP of HR. Listen online: http://voicemail-audio-player.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 17,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "Stripe Receipt: Payment of $99.00 to SaaS Solutions Inc received. View receipt at https://receipts.stripe.com/r/84920",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.09,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 18,
+      "category": "Credential Harvesting",
+      "source_type": "public_dataset",
+      "text": "Adobe Creative Cloud: Your subscription license verification failed. Confirm account credentials to avoid disruption: http://adobe-license-check.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.97,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 19,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "Lyft Receipt: Your airport ride on Wednesday morning was $45.20. View receipt at https://www.lyft.com/ride-details",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.84,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 20,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Urgent Customer Notice: Your monthly account statement is ready for review. Access your secure inbox to view.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 31.96,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 21,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "Apple ID Security: Your Apple ID was used to sign in to iCloud from Safari on macOS. Manage at https://appleid.apple.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.03,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 22,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Hardware Request Approved: New dual 27-inch monitors ordered. Pickup at IT Helpdesk B.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 36.05,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 23,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Your regional bank account status has been suspended. Please contact customer service or verify your account details online immediately.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.4,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 24,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Bank 2FA Code: 849201 is your one-time password for online wire transfer verification.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 97.34,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 25,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "NOTICE: Unpaid invoice #84920 of $499 due today!! Pay at h_t_t_p://bit.ly/invoice-pay-now-direct or face legal action.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.48,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 26,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Security Alert: Unauthorized login attempt detected on your bank profile. Call our security department immediately to block access.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 91.45,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 27,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "Zoom Client Patch Notice: Recommended desktop client security patch v5.16 available at https://zoom.us/download",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 5.24,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 28,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Welcome to the Python Data Science Digest! In this issue, we cover feature selection and model auditing.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.13,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 29,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "Docusign Security: Digital certificate audit log completed for document signers. View at https://www.docusign.com/documents",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.62,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 30,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "Google I/O Notice: Registration confirmed for local I/O Extended session at https://io.google/2026",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.71,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 31,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Notice: Your annual membership subscription has expired. Please log in to your account management portal to update billing.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 44.85,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 32,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Notice ID-9482: Account restricted!! Re-activate profile at h_t_t_p://account-reactivate-portal-site.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 33,
+      "category": "Banking Statements",
+      "source_type": "public_dataset",
+      "text": "Fidelity Investments: Quarterly portfolio performance report available online at https://www.fidelity.com/account-statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 25.7,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 34,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Payment issue detected: We were unable to process your recent monthly subscription charge. Please verify billing details.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 95.57,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 35,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "Instagram Notice: Your account was flagged for copyright infringement. Submit an appeal within 24 hours to prevent account deletion: http://instagram-appeal-verify.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.47,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 36,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Hi everyone, the updated brand guidelines document has been published to the internal Wiki page.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 17.14,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 37,
+      "category": "Reward Lures",
+      "source_type": "public_dataset",
+      "text": "Starbucks Reward Notice: Claim your free $50 coffee gift card for completing customer feedback: http://starbucks-survey-reward-claim.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 38,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "O'Reilly Conference Ticket: Pass for Software Architecture Conference confirmed at https://oreilly.com/conferences",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 22.62,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 39,
+      "category": "Financial Fraud",
+      "source_type": "human_curated",
+      "text": "Capital One Alert: Unusual credit card purchase of $899.99 at BestBuy. If unauthorized, report fraud immediately: http://capitalone-card-fraud.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.86,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 40,
+      "category": "Corporate HR",
+      "source_type": "human_curated",
+      "text": "Zoom Meeting Invite: Executive Architecture Review scheduled for tomorrow at 3 PM. Join call at https://zoom.us/j/9842019482",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.36,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 41,
+      "category": "University Notices",
+      "source_type": "human_curated",
+      "text": "ACM Chapter Notice: Annual hackathon project submissions open tomorrow at https://acm.university.edu/hackathon",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 7.12,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 42,
+      "category": "Credential Harvesting",
+      "source_type": "public_dataset",
+      "text": "GitHub Enterprise Alert: Personal access token 'deployment_key' was flagged. Re-authorize token permissions: http://github-token-authorize.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.72,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 43,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Account Verification Required: We detected unusual login attempts on your profile. Please confirm your identity with customer support.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 94.69,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 44,
+      "category": "University Notices",
+      "source_type": "human_curated",
+      "text": "Graduation Office: Senior degree audit checklist status updated. Review at https://registrar.university.edu/audit",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 9.48,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 45,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Great job on finalizing the client demo slides today! The executive board approved the new product roadmap.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 10.44,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 46,
+      "category": "Event Invites",
+      "source_type": "public_dataset",
+      "text": "Meetup Announcement: Data Science & AI Practitioners monthly meetup scheduled at https://www.meetup.com/ai-group",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.25,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 47,
+      "category": "Reward Lures",
+      "source_type": "human_curated",
+      "text": "Flight Voucher Alert: You won a $400 airline travel credit voucher. Claim voucher: http://airline-voucher-claim-portal-site.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 48,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "GitHub Security Alert: Your 2FA authentication security code is 749201. Manage settings at https://github.com/settings/security",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 30.47,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 49,
+      "category": "Financial Fraud",
+      "source_type": "human_curated",
+      "text": "QuickBooks Notice: Payment of $389.99 for annual tech support subscription was billed to your debit card. View receipt or dispute: http://quickbooks-dispute-billing.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.53,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 50,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "Geek Squad Receipt: Auto-renewal charge of $399.99 for Tech Care package was billed to your account. Cancel plan: http://geeksquad-billing-cancel.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.93,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 51,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Twitter/X Code: 849201 is your single-use authentication code for X account sign-in.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 74.59,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 52,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "Executive Request: I am in a client conference and need $500 Apple gift cards purchased immediately for customer rewards. Confirm: http://ceo-giftcard-request.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 53,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "IT Support Alert: VPN connection credentials must be updated before this Friday to maintain remote network access.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 45.83,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 54,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Hi team, tomorrow's project meeting has been moved to 3 PM in Room 204. Please join on time.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.5,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 55,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "URGENT: Verify your account credentials now at h_t_t_p_s://secure-bank-login-update.xyz to avoid account closure!!",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.89,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 56,
+      "category": "Reward Lures",
+      "source_type": "human_curated",
+      "text": "Amazon Gift Card Lure: Claim your $100 Amazon promo code before expiration: http://amazon-promo-code-claim-hub.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.98,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 57,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "PayPal Notice: S.u.s.p.e.n.s.i.o.n alert!! Restore account access at http://paypa1-restore-center-now.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 58,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "Dropbox Storage Warning: Your cloud file syncing has been disabled because your quota is full. Expand storage: http://dropbox-storage-expand.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 91.11,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 59,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Receipt for your monthly cloud hosting subscription: $69.00. Thank you for choosing CloudTech.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 63.85,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 60,
+      "category": "Billing Receipts",
+      "source_type": "public_dataset",
+      "text": "Weekly System Digest: Server cluster uptime reached 99.99% this week. Summary report attached.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 31.58,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 61,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Microsoft Outlook Alert: Password reset request submitted for user@company.com. Confirm at https://micr0soft-account-update-center.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.08,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 62,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "Event Ticket Confirmed: You are registered for International Cyber Security Summit 2026 at https://cybertechsummit.org/pass",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 7.78,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 63,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "Walmart Tracking: Order #84920 ready for home delivery. Confirm delivery time: http://walmart-confirm-delivery-slot.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.51,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 64,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "FedEx Parcel Alert: Express package held at distribution hub. Custom clearance fee of $4.50 required: http://fedex-customs-fee-clearance.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.68,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 65,
+      "category": "Reward Lures",
+      "source_type": "human_curated",
+      "text": "Apple Promo Reward: Congratulations! Selected for iPhone 15 tester gift card reward: http://apple-tester-promo-claim-center.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 66,
+      "category": "Event Invites",
+      "source_type": "public_dataset",
+      "text": "Eventbrite Ticket #94820: Pass for Machine Learning Summit confirmed. View pass at https://www.eventbrite.com/myevents",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.32,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 67,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "Remote Job Selection: Selected for paid Virtual Executive Assistant role ($45/hr). Complete onboarding forms: http://remote-careers-onboarding.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.41,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 68,
+      "category": "Billing Receipts",
+      "source_type": "public_dataset",
+      "text": "Apple Subscription Receipt: iCloud+ 200GB monthly plan ($2.99) billed to card. View at https://support.apple.com/billing",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 11.67,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 69,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Thanks for taking the time to chat today! Attached are the slides from our cloud discussion.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 8.73,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 70,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "Spotify Premium Notice: Your family plan subscription was paused due to payment error. Re-activate membership: http://spotify-billing-restore.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.84,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 71,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "United Airlines Confirmation #UA8492: Flight SFO to ORD confirmed. Check-in opens 24h prior at https://www.united.com/checkin",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.06,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 72,
+      "category": "Reward Lures",
+      "source_type": "human_curated",
+      "text": "Congratulations! You won a $1,000 Target Gift Card in our customer appreciation drawing! Claim prize: http://target-giftcard-winner-claim.xyz",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 73,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Hi engineering team, please review the attached architecture proposal for the upcoming Q4 microservice migration.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 25.28,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 74,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "Google Security Notice: Suspicious sign-in blocked from an unrecognised device in Frankfurt, Germany. If this was not you, verify your password here: http://myaccount-google-security-check.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.27,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 75,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "Tech Internship Offer: Congratulations! Selected for paid Machine Learning internship ($35/hr). Submit details: http://tech-internship-form.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.75,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 76,
+      "category": "University Notices",
+      "source_type": "human_curated",
+      "text": "University Registrar: Fall 2026 final exam schedule is now published. View schedule at https://student.university.edu/schedule",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.93,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 77,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Hi Alex, thanks for sending over the code PR. I will review the changes and leave comments on GitHub.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 78,
+      "category": "University Notices",
+      "source_type": "human_curated",
+      "text": "Coursera Specialization: Complete your capstone project requirements by Sep 5 at https://coursera.org/learn/deep-learning",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 21.05,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 79,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "McAfee Total Protection: Invoice #84920 confirmed for $249.99. Dispute charge: http://mcafee-refund-support-center.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 80,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "PayPal Monthly Summary: July account transaction statement is available. View online at https://www.paypal.com/myaccount/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 12.83,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 81,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "Netflix Alert: We were unable to process your monthly membership payment. Update your credit card to keep watching: http://netflix-update-billing.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.26,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 82,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "Target.com Order Update: Your store pickup order #84920 is ready at customer desk at https://www.target.com/orders",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.73,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 83,
+      "category": "Travel & Delivery",
+      "source_type": "public_dataset",
+      "text": "Airbnb Reservation: Booking #HM9482 in Seattle confirmed. View check-in guide at https://www.airbnb.com/trips",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.17,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 84,
+      "category": "Delivery Scams",
+      "source_type": "public_dataset",
+      "text": "UPS Tracking Alert: Courier was unable to access front entrance. Schedule redelivery slot: http://ups-delivery-reschedule-update.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.7,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 85,
+      "category": "Financial Fraud",
+      "source_type": "human_curated",
+      "text": "Bank of America Alert: A wire transfer of $4,200.00 to account ending in 8912 was submitted. If you did not initiate this, dispute transfer: http://boa-wire-dispute.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 88.06,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 86,
+      "category": "Banking Statements",
+      "source_type": "public_dataset",
+      "text": "Vanguard E-Delivery: Quarterly investment statement is ready for secure download at https://personal.vanguard.com/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 9.54,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 87,
+      "category": "Event Invites",
+      "source_type": "public_dataset",
+      "text": "PyData Conference: Full conference schedule published. View track details at https://pydata.org/chicago2026",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 18.5,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 88,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "Zoom Cloud Security: Mandatory security client update required for your account. Sign in to install patch: http://zoom-client-patch.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 93.91,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 89,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "AT&T Alert: Mobile service line ending in 4920 scheduled for termination. Pay past due balance: http://att-pay-bill-online.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.16,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 90,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Team Announcement: Please join me in welcoming Michael, who joins our DevOps squad as Principal Infrastructure Lead!",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 8.14,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 91,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "Slack Workspace Notice: Your session was invalidated by the admin team. Sign in again to reconnect: http://slack-login-auth-portal.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.09,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 92,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "DHL Express Notice: Shipment #DHL-84920 is awaiting address confirmation. Update delivery preferences: http://dhl-address-confirm-portal.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.27,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 93,
+      "category": "Reward Lures",
+      "source_type": "human_curated",
+      "text": "Prize Winner Alert: You were chosen in our monthly subscriber raffle ($5,000 value). Claim prize: http://subscriber-raffle-winner-center.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.92,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 94,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "Amazon.com Order #114-8492019: Item 'USB-C Docking Station' shipped. Track package at https://www.amazon.com/your-orders",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.14,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 95,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "PayPal Security Code: 948201 is your PayPal security passcode for instant verification.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 90.92,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 96,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "Uber Receipt: Your ride on Tuesday morning was $32.40. Download official invoice at https://riders.uber.com/trips",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.64,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 97,
+      "category": "Financial Fraud",
+      "source_type": "human_curated",
+      "text": "FINAL NOTICE: Invoice #INV-94820 for $1,450.00 is past due. Failure to settle balance today will result in immediate legal debt collection: http://pay-invoice-now-portal.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.87,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 98,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Payroll Alert: Direct deposit routing error detected for salary distribution. Please contact HR or submit updated bank routing info to payroll.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 46.56,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 99,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Reminder: The bi-weekly sprint planning meeting is scheduled for 11:00 AM tomorrow in Conference Room 4.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 12.17,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 100,
+      "category": "Travel & Delivery",
+      "source_type": "public_dataset",
+      "text": "Delta Air Lines Receipt: Flight confirmation #DL9482 booked. View flight details at https://www.delta.com/myflights",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.02,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 101,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "Dear customer, your webmail quota allocation of 10GB has been reached. In order to receive new messages, you must re-verify your password immediately: http://mail-server-upgrade-auth.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.67,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 102,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "Cyber Forum Access: Access link for live keynote presentation at https://cyberforum.org/live",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 14.36,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 103,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Uber Code: Your Uber security passcode is 4920. Never share this code with anyone.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 35.71,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 104,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "CRITICAL NOTICE: U.R.G.E.N.T account status alert. Verify login at h_t_t_p://fake-bank-login.com immediately!!",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 105,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "Microsoft Account Security: Password successfully updated for admin@techcorp.com. Review log at https://account.microsoft.com/security",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 30.44,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 106,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Final Warning: Your annual tax refund payment of $1,420 is pending account confirmation. Contact finance department immediately.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 90.5,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 107,
+      "category": "Employment Scams",
+      "source_type": "public_dataset",
+      "text": "Workday HR Alert: Annual performance appraisal review form available. Complete review: http://workday-appraisal-form.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.55,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 108,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "Capital One Alert: Payment reminder for credit card ending 4920 due in 3 days. Pay at https://www.capitalone.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.02,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 109,
+      "category": "Account Suspension",
+      "source_type": "public_dataset",
+      "text": "Verizon Wireless: Account locked after unrecognised device login. Restore access: http://verizon-unlock-account.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 110,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "HR Payroll Alert: Direct deposit routing error detected for Friday's salary distribution. Re-enter bank routing info: http://hr-payroll-bank-routing.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.93,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 111,
+      "category": "Security Notifications",
+      "source_type": "public_dataset",
+      "text": "1Password Vault Alert: Shared vault access granted to team lead. View access logs at https://my.1password.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 9.53,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 112,
+      "category": "Corporate HR",
+      "source_type": "public_dataset",
+      "text": "Workday HR Alert: Annual performance self-evaluation form is available at https://workday.company.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.49,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 113,
+      "category": "Corporate HR",
+      "source_type": "human_curated",
+      "text": "ADP Payroll Statement: Direct deposit paystub for pay period ending Aug 15 ready at https://my.adp.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.34,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 114,
+      "category": "Account Suspension",
+      "source_type": "public_dataset",
+      "text": "Facebook Security: Suspicious password reset request detected from IP 192.168.1.45. If unauthorized, cancel request: http://facebook-security-cancel.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.76,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 115,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "Apple ID Restricted: Your Apple account was locked for security reasons after 3 failed password attempts. Unlock account: http://appleid-unlock-support-center.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.52,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 116,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Apple ID Verification: Your verification code is 194820. Enter code to complete sign-in.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 87.17,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 117,
+      "category": "Travel & Delivery",
+      "source_type": "human_curated",
+      "text": "DoorDash Receipt: Your lunch order from Noodle House was delivered. View receipt at https://www.doordash.com/orders",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.35,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 118,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Security review required: Your profile requires identity verification to maintain active service access.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.13,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 119,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Sprint Retrospective Notes: Key takeaways from today's discussion have been added to the team Wiki page.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 22.57,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 120,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Final Warning: Tax refund $1,420 pending! Claim at h_t_t_p://irs-refund-claim-portal.xyz immediately!!",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 121,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Account Verification Required: Complete your profile verification before midnight to prevent account access restriction.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.86,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 122,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "Best Buy Notice: Purchase receipt for $799.99 electronic order. View receipt or report fraud: http://bestbuy-order-verify.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.53,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 123,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Action required regarding your account status. Failure to verify credentials within 48 hours will result in permanent account termination.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.13,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 124,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "Chase Account Statement: Your August monthly checking account statement is ready to view at https://online.chase.com/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.42,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 125,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "AWS Monthly Invoice: Your AWS bill for July 2026 ($84.50) is ready to view at https://console.aws.amazon.com/billing",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.94,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 126,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "System Alert: Security settings update required for all registered system users. Complete update today.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 66.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 127,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "ALERT: Password reset requested! If not you, block request at h.t.t.p://block-password-reset-now.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 80.98,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 128,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Receipt for your recent ride: $18.50. Thank you for riding with us. View trip details in app.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 7.47,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 129,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "GitHub Invoice: Monthly organization plan ($21.00) processed. Download PDF invoice at https://github.com/organizations/billing",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 85.07,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 130,
+      "category": "Employment Scams",
+      "source_type": "public_dataset",
+      "text": "Company W-2 Form Alert: Your electronic W-2 tax statement is ready. Download document: http://w2-tax-statement-download.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.82,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 131,
+      "category": "Reward Lures",
+      "source_type": "synthetic_adversarial",
+      "text": "Crypto Airdrop Notice: You received 500 USDT bonus in our community giveaway. Accept transfer: http://crypto-airdrop-claim-now.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.89,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 132,
+      "category": "Corporate HR",
+      "source_type": "human_curated",
+      "text": "Docusign Completed: All signatures recorded for 'Vendor Services Contract.pdf'. View at https://www.docusign.com/documents",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.17,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 133,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "HR Policy Update: Mandatory digital signature required for updated 2026 employee conduct code: http://hr-policy-sign-portal.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.95,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 134,
+      "category": "University Notices",
+      "source_type": "public_dataset",
+      "text": "Library Notice: Reserved textbook 'Deep Learning Architectures' is ready for pickup at https://library.university.edu",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.82,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 135,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "Okta Single Sign-On: Your identity access token requires manual re-validation before end of day. Authenticate at http://okta-sso-token-verify.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.39,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 136,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Please remember to submit your monthly expense reimbursement reports in SAP by end of day Thursday.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 12.26,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 137,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Google Account Warning: Storage quota full. Upgrade cloud storage space at https://g00gle-cloud-storage-expand.com/verify",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 96.53,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 138,
+      "category": "University Notices",
+      "source_type": "human_curated",
+      "text": "IEEE Conference Notice: Camera-ready manuscript deadline extended to Aug 30. Submit at https://easychair.org/conferences",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 19.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 139,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Google Security: 849201 is your 2-step verification code. Never share this code with anyone.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 47.73,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 140,
+      "category": "Corporate HR",
+      "source_type": "public_dataset",
+      "text": "BambooHR Notice: Vacation request for Sep 1-5 approved by engineering manager at https://company.bamboohr.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.63,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 141,
+      "category": "Hard Legitimate",
+      "source_type": "public_dataset",
+      "text": "WhatsApp Code: Your WhatsApp verification code is 849-201. Keep this code secret.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 71.79,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 142,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "ADP Payroll Notice: Direct deposit account change requested. Confirm request: http://adp-payroll-direct-deposit.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.79,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 143,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Action required regarding your user account profile. Visit the help desk website for more information.",
+      "actual_label": 1,
+      "predicted_label": 0,
+      "risk_score_pct": 32.18,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 144,
+      "category": "Delivery Scams",
+      "source_type": "human_curated",
+      "text": "Amazon Delivery Notice: Package #114-84920 requires gate code for delivery. Provide instructions: http://amazon-gate-code-update.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.33,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 145,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "DocuSign Login Required: An encrypted legal agreement is waiting for your signature. Log in to view: http://docusign-login-verify.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.92,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 146,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "Google Security Notice: A new iPad device signed in to your account. Review activity at https://myaccount.google.com/notifications",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.55,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 147,
+      "category": "Reward Lures",
+      "source_type": "human_curated",
+      "text": "Costco Reward Alert: Claim your $500 shopper survey gift card bonus before midnight: http://costco-rewards-bonus-claim-center.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 148,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Confirm your identity: Suspicious activity was detected on your account profile. Review security settings online.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 80.79,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 149,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "AWS Summit Registration: Registration confirmed for AWS Chicago Summit 2026 at https://aws.amazon.com/events/summits",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 150,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Here is the agenda for tomorrow's cybersecurity workshop: 1. Introduction, 2. Feature engineering, 3. Coding.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 21.15,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 151,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Security Warning: Unrecognised activity reported on your account. Review security log immediately to protect data.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 75.7,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 152,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "IT Support Notice: Your corporate network account password will expire in 3 hours. Click to keep current password: http://company-pass-renew.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.28,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 153,
+      "category": "Financial Fraud",
+      "source_type": "public_dataset",
+      "text": "Stripe Merchant Alert: Your monthly payout of $2,840.00 is on hold due to unverified tax documentation. Submit tax form W-9: http://stripe-tax-verification.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 95.69,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 154,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Docusign Agreement: Executive VP sent you an urgent contract. Sign document at https://docusign-contract-verify-sign-now.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 96.65,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 155,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "Webinar Reminder: 'Advanced NLP for Threat Detection' starts in 15 minutes. Join at https://zoom.us/j/8492019482",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.6,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 156,
+      "category": "University Notices",
+      "source_type": "human_curated",
+      "text": "Canvas LMS Notice: Assignment 'Cloud Computing Lab 4' is due tomorrow at 11:59 PM. Submit at https://canvas.university.edu",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.31,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 157,
+      "category": "Financial Fraud",
+      "source_type": "human_curated",
+      "text": "PayPal Transfer Alert: You sent $850.00 USD to Digital Assets Corp. If this was an error, cancel transaction: http://paypa1-dispute-transaction.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.67,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 158,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "A.c.t.i.o.n R.e.q.u.i.r.e.d: Confirm your bank routing details at http://hr-payroll-update-portal-auth.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 159,
+      "category": "Event Invites",
+      "source_type": "human_curated",
+      "text": "Luma Event Invite: Invited to AI Founders Meetup. RSVP at https://lu.ma/ai-founders-2026",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 61.18,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 160,
+      "category": "University Notices",
+      "source_type": "public_dataset",
+      "text": "edX Course Notice: Module 5 video lectures and lab assignments are now available at https://www.edx.org/course/machine-learning",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.72,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 161,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Microsoft Subscription Notice: Microsoft 365 Family annual plan renewal confirmed ($99.99/yr) at https://account.microsoft.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 5.37,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 162,
+      "category": "Hard Legitimate",
+      "source_type": "public_dataset",
+      "text": "Amazon Security Code: 849201 is your Amazon one-time passcode. Do not disclose to anyone.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 45.15,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 163,
+      "category": "URL-less Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Security Notice: Someone attempted to access your corporate webmail account from an unrecognized IP address. Change your password.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 55.77,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 164,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Apple ID Unlock: Account restricted due to multiple failed logins. Restore access at https://app1e-unlock-support-portal.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 96.28,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 165,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Database Update: The database schema migration executed successfully with zero data loss or downtime.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 26.45,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 166,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "PayPal Security Notice: Please verify your account billing credentials at https://paypa1-security-verify-center.com to maintain active status.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.91,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 167,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Weekly status update: Database migration completed with zero downtime. All unit tests passing.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 31.66,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 168,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "USPS Parcel Tracker: Redelivery fee required for package #84920. Pay fee at https://usps-redelivery-tracking-update-hub.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 93.56,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 169,
+      "category": "Employment Scams",
+      "source_type": "human_curated",
+      "text": "SharePoint HR Folder: Access granted to restricted executive salary review folder. Access files: http://sharepoint-hr-folder-access.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.28,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 170,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Notification: Customer record update requested. Verify your profile details at your earliest convenience.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 82.94,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 171,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "Amazon Prime Notice: Your Prime subscription was suspended because your credit card on file expired. Update payment: http://amazon-prime-billing-update.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 172,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Chase Security Alert: Debit card locked. Unlock card online at https://chase-card-unlock-online-portal.com/verify",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.56,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 173,
+      "category": "Billing Receipts",
+      "source_type": "human_curated",
+      "text": "Thank you for renewing your CyberTech Annual License. Receipt and license key attached.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 22.8,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 174,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Reminder: The company office will be closed on Monday for the national holiday. Have a great weekend!",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.34,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 175,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "Discover Card Alert: Your August electronic statement is now ready to view at https://www.discover.com/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.39,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 176,
+      "category": "Delivery Scams",
+      "source_type": "public_dataset",
+      "text": "Norton LifeLock Notice: Annual membership renewal fee ($299.00) processed. Call support or request refund: http://norton-cancel-billing.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.9,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 177,
+      "category": "Corporate HR",
+      "source_type": "human_curated",
+      "text": "Benefits Notice: 401k annual employer matching contribution summary available at https://benefits.company.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 5.55,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 178,
+      "category": "Hard Legitimate",
+      "source_type": "public_dataset",
+      "text": "LinkedIn Security: 194820 is your verification PIN for mobile app authentication.",
+      "actual_label": 0,
+      "predicted_label": 1,
+      "risk_score_pct": 98.67,
+      "status": "FAIL"
+    },
+    {
+      "sample_id": 179,
+      "category": "Credential Harvesting",
+      "source_type": "human_curated",
+      "text": "Action Required: Your Microsoft 365 security session expired due to inactivity. Re-enter your credentials to stay signed in: http://msofice365-session-refresh.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.8,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 180,
+      "category": "Typosquatting",
+      "source_type": "synthetic_adversarial",
+      "text": "Amazon Rewards Notice: Claim your $500 customer appreciation gift card bonus at https://amaz0n-rewards-bonus-claim.org/claim",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 181,
+      "category": "Corporate HR",
+      "source_type": "human_curated",
+      "text": "Interview Schedule: Senior Staff Software Engineer role at TechCorp - Select interview slot at https://calendly.com/techcorp-recruiting",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 8.46,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 182,
+      "category": "University Notices",
+      "source_type": "human_curated",
+      "text": "Action Required: University Fall semester tuition payment due by Aug 28 at 11:59 PM. Pay at https://student.university.edu/bursa",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.15,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 183,
+      "category": "Corporate HR",
+      "source_type": "human_curated",
+      "text": "Google Meet Invitation: Team Sprint Planning meeting starting in 10 minutes. Join video at https://meet.google.com/abc-defg-hij",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 9.92,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 184,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Here is the preliminary agenda for tomorrow's security audit review: 1. Threat modeling, 2. Vulnerability triage.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 17.21,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 185,
+      "category": "Reward Lures",
+      "source_type": "human_curated",
+      "text": "Holiday Bonus Raffle: Executive team approved $250 gift certificate bonus for all staff. Claim: http://company-holiday-bonus-claim-portal.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 186,
+      "category": "Security Notifications",
+      "source_type": "human_curated",
+      "text": "AWS Security Notice: Access key created for IAM user service-account-prod. Review at https://console.aws.amazon.com/iam",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.08,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 187,
+      "category": "Generic Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "Important Notice: Account security maintenance required. Click here to confirm your account details.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 60.09,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 188,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "SECURITY ALERT!! Account suspended!! Click http://secure-login-update-service-link.xyz/verify immediately!!",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 189,
+      "category": "Banking Statements",
+      "source_type": "human_curated",
+      "text": "Bank of America Alert: Scheduled payment of $342.00 to Electric Co was processed. Details at https://bankofamerica.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 21.15,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 190,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Please remember to submit your weekly timesheet by end of day Friday. Contact finance if needed.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 11.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 191,
+      "category": "Account Suspension",
+      "source_type": "human_curated",
+      "text": "PayPal Warning: Your account has been temporarily restricted due to suspicious login patterns. Restore full account access: http://paypal-account-restore-center.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.91,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 192,
+      "category": "General Communications",
+      "source_type": "human_curated",
+      "text": "Hey Sarah, are we still meeting for lunch at 12:30 PM today near the main office entrance?",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 6.02,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 193,
+      "category": "Obfuscated Phishing",
+      "source_type": "synthetic_adversarial",
+      "text": "W.A.R.N.I.N.G! Your mail box password expires in 2 hours. Reset at h_t_t_p://mail-reset-portal-web.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.06,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 194,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Notice: Scheduled IT maintenance on the primary VPN gateway is complete. All connections are fully restored.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 16.48,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 195,
+      "category": "Financial Fraud",
+      "source_type": "human_curated",
+      "text": "IRS Direct Deposit Notice: You have a pending federal tax refund of $1,420.00. Confirm your direct deposit routing details: http://irs-gov-refund-payout.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.92,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 196,
+      "category": "Reward Lures",
+      "source_type": "public_dataset",
+      "text": "Walmart Rewards: Selected for $250 gas voucher reward. Claim voucher: http://walmart-rewards-voucher-claim.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 197,
+      "category": "Hard Legitimate",
+      "source_type": "human_curated",
+      "text": "Microsoft Code: 749201 is your single-use code for Microsoft account sign-in.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 43.3,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 198,
+      "category": "Workplace Communication",
+      "source_type": "human_curated",
+      "text": "Thanks for pushing the hotfix for issue #284 to staging. All integration tests are passing cleanly.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 9.55,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "metadata": {
+    "active_model_path": "models/phishing_model_v3.joblib",
+    "active_vectorizer_path": "models/tfidf_vectorizer_v3.joblib",
+    "operating_threshold": 0.5,
+    "init_latency_ms": 88.99,
+    "app_running_locally": true
+  },
+  "real_user_test_summary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "pass_rate_pct": 100.0
+  },
+  "edge_case_summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "pass_rate_pct": 100.0
+  },
+  "smoke_test_summary": {
+    "total": 40,
+    "passed": 40,
+    "failed": 0,
+    "pass_rate_pct": 100.0
+  },
+  "latency_benchmark": {
+    "mean_latency_ms": 0.84,
+    "p95_latency_ms": 0.88,
+    "min_latency_ms": 0.8,
+    "max_latency_ms": 0.94
+  },
+  "rollback_verification": "PASSED \u2705",
+  "final_verdict": "READY FOR LIVE DEMO",
+  "verdict_code": "A. READY FOR LIVE DEMO",
+  "real_user_test_details": [
+    {
+      "id": "RU01",
+      "category": "A. Clearly Phishing Email",
+      "text": "Security Warning: Someone accessed your Microsoft 365 account from Russia. Reset your password immediately at http://msofice365-security-check.net",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.97,
+      "risk_category": "Critical Risk",
+      "recommendation": "\ud83d\udea8 Do NOT click links, download attachments, or enter credentials. Report this email to IT security immediately.",
+      "latency_ms": 14.31,
+      "status": "PASS"
+    },
+    {
+      "id": "RU02",
+      "category": "B. Bank Phishing",
+      "text": "URGENT: Your Chase Bank checking account has been suspended due to unverified SSN. Restore access at http://chase-bank-verify-login.com",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.88,
+      "risk_category": "Critical Risk",
+      "recommendation": "\ud83d\udea8 Do NOT click links, download attachments, or enter credentials. Report this email to IT security immediately.",
+      "latency_ms": 1.09,
+      "status": "PASS"
+    },
+    {
+      "id": "RU03",
+      "category": "C. Payment / Invoice Phishing",
+      "text": "QuickBooks Notice: Payment of $389.99 for annual tech support subscription was billed to your debit card. View receipt or dispute at http://quickbooks-dispute-billing.net",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.57,
+      "risk_category": "Critical Risk",
+      "recommendation": "\ud83d\udea8 Do NOT click links, download attachments, or enter credentials. Report this email to IT security immediately.",
+      "latency_ms": 1.01,
+      "status": "PASS"
+    },
+    {
+      "id": "RU04",
+      "category": "D. Delivery Scam",
+      "text": "USPS Redelivery Alert: Package #9482019482 could not be delivered due to incomplete street address. Pay $2.99 redelivery fee at http://usps-redelivery-address-update.com",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 98.97,
+      "risk_category": "Critical Risk",
+      "recommendation": "\ud83d\udea8 Do NOT click links, download attachments, or enter credentials. Report this email to IT security immediately.",
+      "latency_ms": 0.97,
+      "status": "PASS"
+    },
+    {
+      "id": "RU05",
+      "category": "E. Job / Recruitment Scam",
+      "text": "Remote Job Selection: Selected for paid Virtual Executive Assistant role ($45/hr). Complete onboarding forms at http://remote-careers-onboarding.net",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.43,
+      "risk_category": "Critical Risk",
+      "recommendation": "\ud83d\udea8 Do NOT click links, download attachments, or enter credentials. Report this email to IT security immediately.",
+      "latency_ms": 0.93,
+      "status": "PASS"
+    },
+    {
+      "id": "RU06",
+      "category": "F. URL-Less Phishing",
+      "text": "Payroll Alert: Direct deposit routing error detected for salary distribution. Please contact HR or submit updated bank routing info to payroll immediately.",
+      "expected": "PHISHING",
+      "predicted": "PHISHING",
+      "risk_score_pct": 99.17,
+      "risk_category": "Critical Risk",
+      "recommendation": "\ud83d\udea8 Do NOT click links, download attachments, or enter credentials. Report this email to IT security immediately.",
+      "latency_ms": 0.66,
+      "status": "PASS"
+    },
+    {
+      "id": "RU07",
+      "category": "G. Legitimate Personal Email",
+      "text": "Hey Sarah, are we still meeting for lunch at 12:30 PM today near the main office entrance?",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 1.59,
+      "risk_category": "Low Risk",
+      "recommendation": "\u2705 Message appears consistent with normal legitimate communication.",
+      "latency_ms": 0.63,
+      "status": "PASS"
+    },
+    {
+      "id": "RU08",
+      "category": "H. Legitimate Bank 2FA",
+      "text": "Bank 2FA Passcode: 849201 is your one-time passcode for online banking access. Do not share this code with anyone.",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 7.05,
+      "risk_category": "Low Risk",
+      "recommendation": "\u2705 Message appears consistent with normal legitimate communication.",
+      "latency_ms": 0.66,
+      "status": "PASS"
+    },
+    {
+      "id": "RU09",
+      "category": "I. Legitimate University Notice",
+      "text": "Action Required: University Fall 2026 course registration closes on Friday, Aug 22 at 11:59 PM. Register at https://student.university.edu/registrar",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 0.92,
+      "risk_category": "Low Risk",
+      "recommendation": "\u2705 Message appears consistent with normal legitimate communication.",
+      "latency_ms": 0.84,
+      "status": "PASS"
+    },
+    {
+      "id": "RU10",
+      "category": "J. Legitimate Invoice",
+      "text": "Stripe Receipt: Payment of $49.00 to CyberTech Software received. View official receipt at https://receipts.stripe.com/r/84920",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 2.34,
+      "risk_category": "Low Risk",
+      "recommendation": "\u2705 Message appears consistent with normal legitimate communication.",
+      "latency_ms": 0.99,
+      "status": "PASS"
+    },
+    {
+      "id": "RU11",
+      "category": "K. Normal Workplace Communication",
+      "text": "Hi team, please find attached the quarterly project status report for Q3. Let me know if you have any questions before our meeting tomorrow.",
+      "expected": "LEGITIMATE",
+      "predicted": "LEGITIMATE",
+      "risk_score_pct": 0.98,
+      "risk_category": "Low Risk",
+      "recommendation": "\u2705 Message appears consistent with normal legitimate communication.",
+      "latency_ms": 0.79,
+      "status": "PASS"
+    }
+  ],
+  "edge_case_details": [
+    {
+      "id": "EC01",
+      "name": "Empty Input String",
+      "predicted": "LEGITIMATE",
+      "risk_score": 0.0,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "EC02",
+      "name": "Spaces / Whitespace Only",
+      "predicted": "LEGITIMATE",
+      "risk_score": 0.0,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.0,
+      "status": "PASS"
+    },
+    {
+      "id": "EC03",
+      "name": "Very Short Text ('hi')",
+      "predicted": "LEGITIMATE",
+      "risk_score": 3.08,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.64,
+      "status": "PASS"
+    },
+    {
+      "id": "EC04",
+      "name": "15,000 Char Truncation Test",
+      "predicted": "PHISHING",
+      "risk_score": 100.0,
+      "risk_category": "Critical Risk",
+      "was_truncated": true,
+      "latency_ms": 24.37,
+      "status": "PASS"
+    },
+    {
+      "id": "EC05",
+      "name": "Unicode & Emojis Execution",
+      "predicted": "LEGITIMATE",
+      "risk_score": 27.79,
+      "risk_category": "Low Risk",
+      "was_truncated": false,
+      "latency_ms": 0.93,
+      "status": "PASS"
+    },
+    {
+      "id": "EC06",
+      "name": "Special Characters Test",
+      "predicted": "PHISHING",
+      "risk_score": 99.87,
+      "risk_category": "Critical Risk",
+      "was_truncated": false,
+      "latency_ms": 0.68,
+      "status": "PASS"
+    },
+    {
+      "id": "EC07",
+      "name": "Multiline & Paragraphs",
+      "predicted": "PHISHING",
+      "risk_score": 95.86,
+      "risk_category": "Critical Risk",
+      "was_truncated": false,
+      "latency_ms": 0.81,
+      "status": "PASS"
+    }
+  ]
+}

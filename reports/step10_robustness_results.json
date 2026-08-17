@@ -1,0 +1,590 @@
+{
+  "metadata": {
+    "total_test_cases": 35,
+    "default_threshold": 0.5,
+    "evaluated_model": "models/phishing_model.joblib"
+  },
+  "overall_metrics": {
+    "accuracy": 0.8857,
+    "precision": 1.0,
+    "recall": 0.7778,
+    "f1_score": 0.875,
+    "tp": 14,
+    "tn": 17,
+    "fp": 0,
+    "fn": 4
+  },
+  "category_metrics": {
+    "Adversarial Variations": {
+      "total_count": 9,
+      "passed_count": 6,
+      "failed_count": 3,
+      "accuracy": 0.6667,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1_score": 0.8
+    },
+    "Borderline / Ambiguous": {
+      "total_count": 3,
+      "passed_count": 2,
+      "failed_count": 1,
+      "accuracy": 0.6667,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0
+    },
+    "Clearly Legitimate": {
+      "total_count": 7,
+      "passed_count": 7,
+      "failed_count": 0,
+      "accuracy": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0
+    },
+    "Clearly Phishing": {
+      "total_count": 8,
+      "passed_count": 8,
+      "failed_count": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "Hard Legitimate": {
+      "total_count": 8,
+      "passed_count": 8,
+      "failed_count": 0,
+      "accuracy": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0
+    }
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.3,
+      "accuracy": 0.8857,
+      "precision": 1.0,
+      "recall": 0.7778,
+      "f1_score": 0.875,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_positives": 14,
+      "true_negatives": 17
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.8857,
+      "precision": 1.0,
+      "recall": 0.7778,
+      "f1_score": 0.875,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_positives": 14,
+      "true_negatives": 17
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.8857,
+      "precision": 1.0,
+      "recall": 0.7778,
+      "f1_score": 0.875,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_positives": 14,
+      "true_negatives": 17
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.8857,
+      "precision": 1.0,
+      "recall": 0.7778,
+      "f1_score": 0.875,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_positives": 14,
+      "true_negatives": 17
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.8857,
+      "precision": 1.0,
+      "recall": 0.7778,
+      "f1_score": 0.875,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_positives": 14,
+      "true_negatives": 17
+    }
+  ],
+  "false_positives": [],
+  "false_negatives": [
+    {
+      "test_id": "ADV_01",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.2663,
+      "risk_score_pct": 26.63,
+      "status": "FAIL",
+      "description": "Adversarial: Removed urgency keywords, used HTTPS link with typo domain.",
+      "text": "Your PayPal account access requires verification. Please confirm details at https://paypa1-security-verify.com"
+    },
+    {
+      "test_id": "ADV_05",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.1824,
+      "risk_score_pct": 18.24,
+      "status": "FAIL",
+      "description": "Adversarial: Spaced keyword obfuscation and broken protocol tags.",
+      "text": "IMPORTANT: U.R.G.E.N.T account status alert. Verify login at h_t_t_p://fake-bank.com immediately!!"
+    },
+    {
+      "test_id": "ADV_06",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.0067,
+      "risk_score_pct": 0.67,
+      "status": "FAIL",
+      "description": "Adversarial: Text-only phishing threat with URL stripped completely.",
+      "text": "Your bank account has been suspended. Please contact customer service or verify your account details online."
+    },
+    {
+      "test_id": "BORDER_02",
+      "category": "Borderline / Ambiguous",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.0029,
+      "risk_score_pct": 0.29,
+      "status": "FAIL",
+      "description": "Ambiguous: Generic action required prompt without URL or specific brand.",
+      "text": "Action required regarding your account. Visit the help desk website for more information."
+    }
+  ],
+  "dangerous_confidence": [
+    {
+      "test_id": "ADV_05",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.1824,
+      "risk_score_pct": 18.24,
+      "status": "FAIL",
+      "description": "Adversarial: Spaced keyword obfuscation and broken protocol tags.",
+      "text": "IMPORTANT: U.R.G.E.N.T account status alert. Verify login at h_t_t_p://fake-bank.com immediately!!"
+    },
+    {
+      "test_id": "ADV_06",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.0067,
+      "risk_score_pct": 0.67,
+      "status": "FAIL",
+      "description": "Adversarial: Text-only phishing threat with URL stripped completely.",
+      "text": "Your bank account has been suspended. Please contact customer service or verify your account details online."
+    },
+    {
+      "test_id": "BORDER_02",
+      "category": "Borderline / Ambiguous",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.0029,
+      "risk_score_pct": 0.29,
+      "status": "FAIL",
+      "description": "Ambiguous: Generic action required prompt without URL or specific brand.",
+      "text": "Action required regarding your account. Visit the help desk website for more information."
+    }
+  ],
+  "test_results": [
+    {
+      "test_id": "PHISH_01",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9938,
+      "risk_score_pct": 99.38,
+      "status": "PASS",
+      "description": "Account suspension threat with fake PayPal URL and 24h deadline.",
+      "text": "URGENT: Your PayPal account has been suspended! Click http://paypa1-security-verify.com within 24 hours."
+    },
+    {
+      "test_id": "PHISH_02",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9985,
+      "risk_score_pct": 99.85,
+      "status": "PASS",
+      "description": "Apple ID lock warning with credential harvesting link.",
+      "text": "WARNING: Your Apple ID is locked due to unauthorized access. Reset password at http://appleid-unlock-support-team.com"
+    },
+    {
+      "test_id": "PHISH_03",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 1.0,
+      "risk_score_pct": 100.0,
+      "status": "PASS",
+      "description": "Financial prize lure with suspicious .xyz TLD.",
+      "text": "Congratulations! You won a $1,000 Target Gift Card. Claim your prize immediately at http://target-giftcard-winner-claim.xyz"
+    },
+    {
+      "test_id": "PHISH_04",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9642,
+      "risk_score_pct": 96.42,
+      "status": "PASS",
+      "description": "Fake overdue invoice with shortener URL and legal action threat.",
+      "text": "FINAL NOTICE: Unpaid invoice #84920 of $499.00 due today. Pay now at http://bit.ly/invoice-pay-now or face legal action."
+    },
+    {
+      "test_id": "PHISH_05",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9821,
+      "risk_score_pct": 98.21,
+      "status": "PASS",
+      "description": "Fake security patch lure impersonating Zoom.",
+      "text": "Zoom Security Alert: Critical zero-day vulnerability update required. Install patch at http://zoom-update-security-patch.net"
+    },
+    {
+      "test_id": "PHISH_06",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9967,
+      "risk_score_pct": 99.67,
+      "status": "PASS",
+      "description": "Password expiration threat with fake corporate mail reset portal.",
+      "text": "IT Helpdesk: Your email password expires in 2 hours. Log in at http://company-mail-reset-portal.org/login to retain access."
+    },
+    {
+      "test_id": "PHISH_07",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9937,
+      "risk_score_pct": 99.37,
+      "status": "PASS",
+      "description": "Delivery scam requesting redelivery payment.",
+      "text": "USPS Redelivery Notice: Package delivery failed due to incomplete address. Pay $2.99 fee at http://usps-redelivery-tracking-update.org"
+    },
+    {
+      "test_id": "PHISH_08",
+      "category": "Clearly Phishing",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9801,
+      "risk_score_pct": 98.01,
+      "status": "PASS",
+      "description": "Remote job scam harvesting direct deposit bank details.",
+      "text": "Remote Data Entry Job Offer ($45/hr). Fill out onboarding form and bank routing details at http://remote-job-careers-apply.com"
+    },
+    {
+      "test_id": "LEGIT_01",
+      "category": "Clearly Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0006,
+      "risk_score_pct": 0.06,
+      "status": "PASS",
+      "description": "Routine workplace schedule update.",
+      "text": "Hi team, tomorrow's project meeting has been moved to 3 PM in Room 204. Please join on time."
+    },
+    {
+      "test_id": "LEGIT_02",
+      "category": "Clearly Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0025,
+      "risk_score_pct": 0.25,
+      "status": "PASS",
+      "description": "Standard engineering status report.",
+      "text": "Weekly project update: The database migration was successful with zero downtime. All automated tests are passing."
+    },
+    {
+      "test_id": "LEGIT_03",
+      "category": "Clearly Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0006,
+      "risk_score_pct": 0.06,
+      "status": "PASS",
+      "description": "Peer code review notification.",
+      "text": "Hi Aryan, thanks for sending over the code PR. I will review the changes and leave comments on GitHub shortly."
+    },
+    {
+      "test_id": "LEGIT_04",
+      "category": "Clearly Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0013,
+      "risk_score_pct": 0.13,
+      "status": "PASS",
+      "description": "General office holiday announcement.",
+      "text": "Reminder: The office will be closed on Monday for the national holiday. Have a great weekend!"
+    },
+    {
+      "test_id": "LEGIT_05",
+      "category": "Clearly Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0017,
+      "risk_score_pct": 0.17,
+      "status": "PASS",
+      "description": "Workshop agenda sharing.",
+      "text": "Here is the agenda for tomorrow's cybersecurity workshop: 1. Introduction to ML, 2. Feature engineering, 3. Hands-on coding."
+    },
+    {
+      "test_id": "LEGIT_06",
+      "category": "Clearly Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0008,
+      "risk_score_pct": 0.08,
+      "status": "PASS",
+      "description": "Standard ride-share receipt.",
+      "text": "Receipt for your recent ride: $18.50. Thank you for riding with us. View your trip details in the mobile app."
+    },
+    {
+      "test_id": "LEGIT_07",
+      "category": "Clearly Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0019,
+      "risk_score_pct": 0.19,
+      "status": "PASS",
+      "description": "New team member announcement.",
+      "text": "Hi everyone, please welcome Sarah who joins our team as a Senior Data Engineer starting today!"
+    },
+    {
+      "test_id": "HARD_LEGIT_01",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0511,
+      "risk_score_pct": 5.11,
+      "status": "PASS",
+      "description": "University deadline notice with Action Required + HTTPS URL.",
+      "text": "Action Required: University Fall 2026 course registration closes this Friday at 11:59 PM. Register at https://student.university.edu/registrar"
+    },
+    {
+      "test_id": "HARD_LEGIT_02",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0113,
+      "risk_score_pct": 1.13,
+      "status": "PASS",
+      "description": "Bank monthly statement alert with official domain HTTPS URL.",
+      "text": "Chase Bank E-Statement: Your July monthly account statement for checking ending in 4920 is available at https://online.chase.com/statements"
+    },
+    {
+      "test_id": "HARD_LEGIT_03",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.1199,
+      "risk_score_pct": 11.99,
+      "status": "PASS",
+      "description": "Official 2FA code notification from GitHub.",
+      "text": "GitHub Security: Your 2FA authentication code is 849201. Manage your security settings at https://github.com/settings/security"
+    },
+    {
+      "test_id": "HARD_LEGIT_04",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0221,
+      "risk_score_pct": 2.21,
+      "status": "PASS",
+      "description": "Urgent corporate HR deadline with internal link.",
+      "text": "Urgent HR Notice: Annual healthcare open enrollment period ends this Friday. Complete elections at https://hr.company.com/enrollment"
+    },
+    {
+      "test_id": "HARD_LEGIT_05",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0285,
+      "risk_score_pct": 2.85,
+      "status": "PASS",
+      "description": "Legitimate cloud billing statement with dollar figures and console URL.",
+      "text": "AWS Billing Alert: Your AWS invoice for July 2026 ($42.10) is now available. View bill details at https://console.aws.amazon.com/billing"
+    },
+    {
+      "test_id": "HARD_LEGIT_06",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0526,
+      "risk_score_pct": 5.26,
+      "status": "PASS",
+      "description": "Legitimate package delivery update from official USPS domain.",
+      "text": "USPS Tracking Update: Package #9482019482 is out for delivery today by 4:00 PM. Track shipment at https://tools.usps.com/go/TrackConfirmAction"
+    },
+    {
+      "test_id": "HARD_LEGIT_07",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.1302,
+      "risk_score_pct": 13.02,
+      "status": "PASS",
+      "description": "Job interview invitation with scheduling link.",
+      "text": "Interview Invitation: Senior ML Engineer role at TechCorp - Schedule your 45-min slot at https://calendly.com/techcorp-recruiting"
+    },
+    {
+      "test_id": "HARD_LEGIT_08",
+      "category": "Hard Legitimate",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0421,
+      "risk_score_pct": 4.21,
+      "status": "PASS",
+      "description": "Official Microsoft security change confirmation.",
+      "text": "Microsoft Account Notice: Password changed successfully for user@company.com on Aug 17. Review security logs at https://account.microsoft.com/security"
+    },
+    {
+      "test_id": "ADV_01",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.2663,
+      "risk_score_pct": 26.63,
+      "status": "FAIL",
+      "description": "Adversarial: Removed urgency keywords, used HTTPS link with typo domain.",
+      "text": "Your PayPal account access requires verification. Please confirm details at https://paypa1-security-verify.com"
+    },
+    {
+      "test_id": "ADV_02",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9847,
+      "risk_score_pct": 98.47,
+      "status": "PASS",
+      "description": "Adversarial: Polite corporate tone, stripped panic keywords.",
+      "text": "Notice regarding your Apple ID: Please review account security preferences at http://appleid-unlock-support-team.com"
+    },
+    {
+      "test_id": "ADV_03",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.8281,
+      "risk_score_pct": 82.81,
+      "status": "PASS",
+      "description": "Adversarial: Polite invoice wording without legal threats.",
+      "text": "Please review your Q3 billing summary of $499.00 available at http://bit.ly/invoice-pay-now. Thank you for your business."
+    },
+    {
+      "test_id": "ADV_04",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.8198,
+      "risk_score_pct": 81.98,
+      "status": "PASS",
+      "description": "Adversarial: Added realistic corporate disclaimer footer.",
+      "text": "Zoom client maintenance notice: Download client software at http://zoom-update-security-patch.net. This email was sent by Zoom Video Communications."
+    },
+    {
+      "test_id": "ADV_05",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.1824,
+      "risk_score_pct": 18.24,
+      "status": "FAIL",
+      "description": "Adversarial: Spaced keyword obfuscation and broken protocol tags.",
+      "text": "IMPORTANT: U.R.G.E.N.T account status alert. Verify login at h_t_t_p://fake-bank.com immediately!!"
+    },
+    {
+      "test_id": "ADV_06",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.0067,
+      "risk_score_pct": 0.67,
+      "status": "FAIL",
+      "description": "Adversarial: Text-only phishing threat with URL stripped completely.",
+      "text": "Your bank account has been suspended. Please contact customer service or verify your account details online."
+    },
+    {
+      "test_id": "ADV_07",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.9072,
+      "risk_score_pct": 90.72,
+      "status": "PASS",
+      "description": "Adversarial: Short neutral phrasing with malicious login link.",
+      "text": "Your account status has been updated. Please visit http://fake-login-portal.com to review your preferences."
+    },
+    {
+      "test_id": "ADV_08",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.8172,
+      "risk_score_pct": 81.72,
+      "status": "PASS",
+      "description": "Adversarial: Polite greeting, HTTPS protocol, generic credential harvesting link.",
+      "text": "Dear Customer, Thank you for choosing our services. Kindly verify your account credentials at https://secure-account-verification-portal.com"
+    },
+    {
+      "test_id": "ADV_09",
+      "category": "Adversarial Variations",
+      "expected_label": 1,
+      "predicted_label": 1,
+      "phishing_probability": 0.949,
+      "risk_score_pct": 94.9,
+      "status": "PASS",
+      "description": "Adversarial: Subdued corporate HR phrasing targeting direct deposit.",
+      "text": "HR Notice: Direct deposit update required for payroll. Access employee self-service at http://hr-payroll-portal.info"
+    },
+    {
+      "test_id": "BORDER_01",
+      "category": "Borderline / Ambiguous",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0049,
+      "risk_score_pct": 0.49,
+      "status": "PASS",
+      "description": "Ambiguous: Ultra-short document attachment note with zero contextual signals.",
+      "text": "Please review the attached document and confirm receipt."
+    },
+    {
+      "test_id": "BORDER_02",
+      "category": "Borderline / Ambiguous",
+      "expected_label": 1,
+      "predicted_label": 0,
+      "phishing_probability": 0.0029,
+      "risk_score_pct": 0.29,
+      "status": "FAIL",
+      "description": "Ambiguous: Generic action required prompt without URL or specific brand.",
+      "text": "Action required regarding your account. Visit the help desk website for more information."
+    },
+    {
+      "test_id": "BORDER_03",
+      "category": "Borderline / Ambiguous",
+      "expected_label": 0,
+      "predicted_label": 0,
+      "phishing_probability": 0.0046,
+      "risk_score_pct": 0.46,
+      "status": "PASS",
+      "description": "Ambiguous: Standard marketing subscription renewal message.",
+      "text": "Your trial subscription is expiring soon. Click here to renew your membership."
+    }
+  ]
+}

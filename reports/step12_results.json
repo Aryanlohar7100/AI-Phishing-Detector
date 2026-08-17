@@ -1,0 +1,979 @@
+{
+  "metadata": {
+    "total_independent_samples": 100,
+    "phishing_samples": 50,
+    "legitimate_samples": 50,
+    "default_threshold": 0.5
+  },
+  "blind_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "tp": 50,
+    "tn": 50,
+    "fp": 0,
+    "fn": 0
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.3,
+      "accuracy": 0.96,
+      "precision": 0.9259,
+      "recall": 1.0,
+      "f1_score": 0.9615,
+      "fp": 4,
+      "fn": 0,
+      "tp": 50,
+      "tn": 46
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.99,
+      "precision": 0.9804,
+      "recall": 1.0,
+      "f1_score": 0.9901,
+      "fp": 1,
+      "fn": 0,
+      "tp": 50,
+      "tn": 49
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 50,
+      "tn": 50
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 50,
+      "tn": 50
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "fp": 0,
+      "fn": 0,
+      "tp": 50,
+      "tn": 50
+    }
+  ],
+  "false_positives": [],
+  "false_negatives": [],
+  "all_samples": [
+    {
+      "sample_id": 1,
+      "sub_category": "Legitimate - University/Education",
+      "text": "Coursera Announcement: Complete your certificate requirements by Aug 30 at https://coursera.org/learn/deep-learning",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 23.3,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 2,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Hi Aryan, please find attached the meeting notes and action items from our sync with the DevOps team.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.45,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 3,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Chase Bank E-Statement: Your August checking account statement for account ending 8492 is ready at https://online.chase.com/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.2,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 4,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "HR Direct Deposit Notice: Year-end bonus distribution pending. Confirm bank routing info at http://hr-bonus-payroll-update.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.95,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 5,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Crypto AirDrop Alert: You received 500 USDT bonus in our community giveaway. Claim token at http://crypto-airdrop-bonus.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.01,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 6,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "Walmart Express Tracking: Parcel #84920 awaiting delivery confirmation. Confirm receipt at http://walmart-tracking-confirm.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.5,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 7,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "T-Mobile Alert: SIM card swap request submitted for line ending in 8492. Cancel SIM swap at http://tmobile-sim-cancel-portal.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.35,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 8,
+      "sub_category": "Legitimate - University/Education",
+      "text": "Action Required: University Fall semester tuition payment due by Aug 25 at 11:59 PM. Pay at https://student.university.edu/bursa",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.15,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 9,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "Wire Transfer Notice: Direct wire transfer of $8,450.00 submitted to foreign account. Cancel transfer at http://wire-transfer-cancel-service.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.97,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 10,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Security Alert: Your Webmail account quota has exceeded 99%. Re-authenticate at http://webmail-quota-expand.net to avoid mailbox deletion.",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 11,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "Xero Accounting Notice: Overdue billing charge of $412.00 confirmed. View invoice at http://xero-billing-update.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.97,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 12,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "FedEx Express Alert: Shipment #84920 held at local facility due to unpaid fee ($3.50). Pay fee at http://fedex-customs-fee-pay.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.13,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 13,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "AWS Invoice Alert: Your AWS bill for July 2026 ($54.20) is available. View invoice at https://console.aws.amazon.com/billing",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.63,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 14,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "Amazon Logistics Alert: Package delivery failed due to signature requirement. Reschedule at http://amazon-delivery-reschedule.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 15,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "United Airlines Confirmation #AZ9482: Flight SFO to JFK confirmed. Online check-in opens 24h prior at https://www.united.com/checkin",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.82,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 16,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Slack Workspace Security: Your Session token expired. Login to workspace at http://slack-auth-login-token.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.97,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 17,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Robinhood Tax Document: 1099-B tax document ready for download at https://robinhood.com/documents",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 15.01,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 18,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Vanguard E-Delivery: Your quarterly mutual fund statement is now available at https://personal.vanguard.com/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 7.28,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 19,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "Square POS Alert: Payment refund request of $215.00 initiated by customer. Approve refund at http://square-pos-refund-portal.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.93,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 20,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "DHL Express Notice: Import duty clearance fee of $7.20 pending. Pay online at http://dhl-import-duty-clearance.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.31,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 21,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Team update: Please welcome David who joins our backend infrastructure engineering squad today!",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 46.77,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 22,
+      "sub_category": "Legitimate - University/Education",
+      "text": "ACM Student Chapter: Annual hackathon registration opens tomorrow at https://acm.university.edu/hackathon",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 9.9,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 23,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "Spotify Premium Alert: Payment failure on family plan. Update billing at http://spotify-billing-update.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.9,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 24,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Costco Rewards Alert: You were selected for a $500 Costco gift voucher! Claim prize at http://costco-shopper-rewards.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 25,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "Zoom Security Update: Mandatory security update v5.14 available for download at https://zoom.us/download",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 7.44,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 26,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "Invoice #94820 Alert: Past due balance of $1,299.00 required immediately to stop legal action. Settle bill at http://invoice-payment-portal.xyz",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.95,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 27,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Remote Executive Assistant Job Offer ($50/hr). Submit resume and bank details at http://remote-executive-jobs.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.79,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 28,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "DoorDash Receipt: Your order from Bistro Grill has been delivered. View receipt at https://www.doordash.com/orders",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.29,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 29,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "GitHub Enterprise: Personal Access Token revoked. Re-authorize token at http://github-enterprise-auth-token.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.86,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 30,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "PayPal Statement: Monthly account summary for July is available. Log in at https://www.paypal.com/myaccount/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.11,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 31,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "QuickBooks Invoice Alert: Subscription payment of $649.99 processed. View invoice receipt or dispute at http://quickbooks-dispute-service.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.97,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 32,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Voicemail Alert: 1 new encrypted voicemail from HR Director. Play message at http://voicemail-audio-player.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.83,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 33,
+      "sub_category": "Legitimate - University/Education",
+      "text": "edX Course Alert: Week 4 lectures and assignments are now unlocked at https://www.edx.org/course/machine-learning",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.31,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 34,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "Dropbox Storage Alert: File synching paused due to exceeded account limit. Upgrade account at http://dropbox-quota-upgrade.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.54,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 35,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "Uber Receipt: Your trip on Monday afternoon was $24.80. Download invoice at https://riders.uber.com/trips",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.49,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 36,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Cisco AnyConnect VPN Alert: Critical SSL-VPN client certificate renewal required. Sign in at http://company-vpn-cert-update.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.18,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 37,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "Okta Security Notice: MFA factor SMS added to your Okta account. Review settings at https://company.okta.com/enduser/settings",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.74,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 38,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "AWS IAM Alert: Access key created for IAM user deployment-bot. Manage access keys at https://console.aws.amazon.com/iam",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.29,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 39,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "Geek Squad Tech Support: Auto-renewal of $499.99 completed. Cancel plan at http://geeksquad-tech-renewal-cancel.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.69,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 40,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "IRS Refund Alert: Federal tax refund of $1,850.00 waiting for direct deposit. Claim refund at http://irs-gov-tax-refund-claim.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 100.0,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 41,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Tech Conference Pass: VIP pass granted for AI Summit 2026. Download badge at http://ai-summit-badge-download.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.64,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 42,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "USPS Parcel Notice: Undelivered mail item #94820 held at post office. Pay redelivery fee at http://usps-post-office-redelivery.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.04,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 43,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Google Admin Security: Your Administrator password will expire in 4 hours. Retain password at http://google-admin-reset-portal.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.84,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 44,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "Delta Air Lines Receipt: Flight confirmation #DL8492 booked. View itinerary at https://www.delta.com/myflights",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.83,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 45,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "X/Twitter Security: Account locked following suspicious login from Russia. Unlock profile at http://twitter-account-unlock-verify.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 46,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "Coinbase Security: Withdrawal of 0.25 ETH ($850.00) initiated. Cancel transaction at http://coinbase-withdrawal-cancel.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.89,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 47,
+      "sub_category": "Legitimate - University/Education",
+      "text": "Canvas LMS Notice: Assignment 'Distributed Systems Lab 3' is due tomorrow at 11:59 PM. Submit at https://canvas.university.edu",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.37,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 48,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "LinkedIn Restriction: Account restricted due to automated message spam flags. Appeal ban at http://linkedin-account-appeal.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.16,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 49,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "Microsoft Account Notice: Password changed successfully for user@company.com on Aug 17. Details at https://account.microsoft.com/security",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 10.66,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 50,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "Stripe Merchant Notice: Account payout on hold due to missing tax ID. Submit tax form at http://stripe-tax-id-verification.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 97.97,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 51,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "Steam Security Alert: Account trade functionality suspended. Verify mobile authenticator at http://steam-security-trade-unlock.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 52,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Workday HR Notice: Annual W-2 tax statement available. Re-enter SSN to unlock tax document at http://workday-tax-verify.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.43,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 53,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "Bank of America Wire Alert: Incoming transfer of $3,500.00 pending verification. Accept wire at http://boa-wire-transfer-accept.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.95,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 54,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "Best Buy Receipt: Electronic purchase of $899.99 processed. View invoice at http://bestbuy-receipt-verify.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.93,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 55,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Okta Identity Portal: Unusual login attempt from China detected. Verify multi-factor auth at http://okta-auth-verify-security.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 56,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Capital One Notice: Payment reminder for credit card ending in 1029 due in 5 days. Pay at https://www.capitalone.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.64,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 57,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "DocuSign Security: Encrypted vendor contract received. Verify credentials to view document at http://docusign-secure-login.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 58,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "Apple ID Notification: Your Apple ID was used to sign in to iCloud on a new web browser. Manage at https://appleid.apple.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.02,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 59,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "McAfee Total Protection: Invoice #84920 processed for $299.99. Dispute charge at http://mcafee-billing-dispute.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 60,
+      "sub_category": "Legitimate - University/Education",
+      "text": "Graduation Office: Degree audit checklist available for graduating seniors at https://registrar.university.edu/audit",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 8.95,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 61,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Reminder: All quarterly expense reports must be submitted in Concur by 5:00 PM this Friday.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 13.93,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 62,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "Target.com Order Update: Your pickup order #84920 is ready at store counter. View details at https://www.target.com/orders",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.53,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 63,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Notice: Office building HVAC maintenance scheduled for Saturday morning. No disruption to remote servers.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 39.61,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 64,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Target Survey Bonus: Complete 2-min survey to receive $250 e-gift card at http://target-survey-bonus-claim.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 65,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Hi team, attached is the revised Q4 product roadmap following yesterday's executive review.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 32.81,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 66,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "Docusign Security: Security verification completed for document signers. View audit trail at https://www.docusign.com/documents",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 11.83,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 67,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Executive Board Request: Need $500 Apple gift cards purchased immediately for client meeting. Confirm at http://exec-board-request.info",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.91,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 68,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "1Password Alert: Vault shared with team member engineering-lead. View vault logs at https://my.1password.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 17.39,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 69,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "GitHub 2FA Code: Your two-factor authentication code is 492019. Manage security at https://github.com/settings/security",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 34.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 70,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "Airbnb Reservation Confirmed: Booking #HM8492 in San Francisco confirmed. View reservation at https://www.airbnb.com/trips",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 2.91,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 71,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Discover Card E-Statement: Your monthly statement is ready to view online at https://www.discover.com/statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 6.76,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 72,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "Internship Selection Notice: Congratulations! Selected for paid software engineering internship. Complete forms at http://internship-onboarding-portal.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.65,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 73,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Hi everyone, the updated API documentation for the v3 release is now live on our internal developer portal.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.82,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 74,
+      "sub_category": "Phishing - Job/Social Engineering",
+      "text": "University Grant Notice: Student research stipend of $1,200 available. Submit bank info at http://student-grant-payout.edu-verify.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.81,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 75,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "Lyft Receipt: Your ride on Tuesday morning was $15.40. View trip receipt at https://www.lyft.com/ride-details",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.51,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 76,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Great work on the model evaluation presentation! The engineering leadership team approved our proposal.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 20.91,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 77,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Fidelity Statement: Quarterly investment portfolio summary available online at https://www.fidelity.com/account-statements",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 27.96,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 78,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "UPS Delivery Exception: Driver unable to locate address. Update delivery address at http://ups-address-correction-portal.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.64,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 79,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "Amazon.com Order #114-9482019: Item 'USB-C Cable 6ft' shipped. Track shipment at https://www.amazon.com/your-orders",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 3.48,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 80,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Please remember to update your JIRA ticket status before our daily standup meeting at 9:30 AM.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 11.5,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 81,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "Slack Security Alert: New login to workspace TechTeam from Firefox on Linux. View sessions at https://slack.com/account/logs",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 13.89,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 82,
+      "sub_category": "Legitimate - University/Education",
+      "text": "IEEE Conference Notice: Camera-ready paper submission deadline is Aug 25. Submit files at https://easychair.org/conferences",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 13.98,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 83,
+      "sub_category": "Phishing - Delivery/Invoice",
+      "text": "Norton Security Invoice: Renewal charge of $349.00 billed to your card. Request refund at http://norton-refund-claim-portal.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 84,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "iCloud Backup Warning: Daily iCloud backup failed. Re-enter Apple ID credentials at http://icloud-backup-verify-login.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 85,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Office 365 Notice: Someone tried to change your MFA phone number from IP 185.220.101.5. Revoke request at http://msofice365-auth-revoke.org",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 95.26,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 86,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Thanks for fixing the database connection pool leak in PR #142. Code changes look great!",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 8.41,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 87,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "Verizon Wireless Notice: Mobile line flagged for automatic disconnection. Restore service at http://verizon-line-restore.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.15,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 88,
+      "sub_category": "Phishing - Credential Theft",
+      "text": "Adobe Sign Alert: Executive signature required on NDA. Login to review document at http://adobesign-document-verify.com/login",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.99,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 89,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "Discord Account Lock: Account flagged for Terms of Service violation. Submit appeal at http://discord-account-appeal.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 98.92,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 90,
+      "sub_category": "Legitimate - University/Education",
+      "text": "Library Notice: Borrowed book 'Pattern Recognition' is due back in 3 days. Renew online at https://library.university.edu",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 0.69,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 91,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "USPS Tracking Update: Package #9482019482 is out for delivery today by 4:00 PM. Track at https://tools.usps.com/go/TrackConfirmAction",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.84,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 92,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Stripe Receipt: Payment of $29.00 to CloudService Inc received. View receipt at https://receipts.stripe.com/r/84920",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 6.56,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 93,
+      "sub_category": "Legitimate - University/Education",
+      "text": "University Registrar: Fall 2026 official class schedule is published. View schedule at https://student.university.edu/schedule",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 4.76,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 94,
+      "sub_category": "Legitimate - University/Education",
+      "text": "FAFSA Student Aid: Your 2026 Student Aid Report (SAR) has been processed. View details at https://studentaid.gov",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.04,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 95,
+      "sub_category": "Phishing - Account Suspension",
+      "text": "AT&T Wireless Warning: Account suspended due to invalid billing address. Update payment at http://att-billing-update-service.com",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.9,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 96,
+      "sub_category": "Legitimate - Security/2FA",
+      "text": "Google Security Alert: A new Linux device signed in to your account. Review activity at https://myaccount.google.com/notifications",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.56,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 97,
+      "sub_category": "Legitimate - Financial/Statements",
+      "text": "Bank of America Alert: Your automatic credit card payment of $214.50 was processed. View details at https://bankofamerica.com",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 26.59,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 98,
+      "sub_category": "Phishing - Financial/Payment",
+      "text": "PayPal Payment Confirmation: You sent $750.00 to CryptoMarket LLC. If unauthorized, dispute charge at http://paypa1-dispute-center.net",
+      "actual_label": 1,
+      "predicted_label": 1,
+      "risk_score_pct": 99.84,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 99,
+      "sub_category": "Legitimate - Delivery/Travel/Services",
+      "text": "FedEx Express Delivery: Package delivered at front porch. View photo proof at https://www.fedex.com/apps/fedextrack",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 1.89,
+      "status": "PASS"
+    },
+    {
+      "sample_id": 100,
+      "sub_category": "Legitimate - Workplace",
+      "text": "Reminder: Sprint retrospective meeting is scheduled for tomorrow at 2:00 PM in Conference Room 3.",
+      "actual_label": 0,
+      "predicted_label": 0,
+      "risk_score_pct": 17.28,
+      "status": "PASS"
+    }
+  ]
+}

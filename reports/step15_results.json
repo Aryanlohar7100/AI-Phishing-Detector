@@ -1,0 +1,134 @@
+{
+  "integrity_check": "PASSED",
+  "benchmark_summary": [
+    {
+      "Benchmark": "Step 10 Robustness",
+      "Size": 35,
+      "v2_Acc": 0.9429,
+      "v3_Acc": 1.0,
+      "v2_Prec": 0.9,
+      "v3_Prec": 1.0,
+      "v2_Rec": 1.0,
+      "v3_Rec": 1.0,
+      "v2_F1": 0.9474,
+      "v3_F1": 1.0,
+      "v2_FP": 2,
+      "v3_FP": 0,
+      "v2_FN": 0,
+      "v3_FN": 0
+    },
+    {
+      "Benchmark": "Step 11 Holdout (Full)",
+      "Size": 589,
+      "v2_Acc": 0.9966,
+      "v3_Acc": 0.9966,
+      "v2_Prec": 1.0,
+      "v3_Prec": 1.0,
+      "v2_Rec": 0.9936,
+      "v3_Rec": 0.9936,
+      "v2_F1": 0.9968,
+      "v3_F1": 0.9968,
+      "v2_FP": 0,
+      "v3_FP": 0,
+      "v2_FN": 2,
+      "v3_FN": 2
+    },
+    {
+      "Benchmark": "Step 12 Independent",
+      "Size": 100,
+      "v2_Acc": 1.0,
+      "v3_Acc": 1.0,
+      "v2_Prec": 1.0,
+      "v3_Prec": 1.0,
+      "v2_Rec": 1.0,
+      "v3_Rec": 1.0,
+      "v2_F1": 1.0,
+      "v3_F1": 1.0,
+      "v2_FP": 0,
+      "v3_FP": 0,
+      "v2_FN": 0,
+      "v3_FN": 0
+    },
+    {
+      "Benchmark": "Step 13 Real-World",
+      "Size": 198,
+      "v2_Acc": 0.9242,
+      "v3_Acc": 0.9798,
+      "v2_Prec": 0.9126,
+      "v3_Prec": 0.98,
+      "v2_Rec": 0.94,
+      "v3_Rec": 0.98,
+      "v2_F1": 0.9261,
+      "v3_F1": 0.98,
+      "v2_FP": 9,
+      "v3_FP": 2,
+      "v2_FN": 6,
+      "v3_FN": 2
+    },
+    {
+      "Benchmark": "Step 15 Adversarial Reg",
+      "Size": 40,
+      "v2_Acc": 0.925,
+      "v3_Acc": 0.975,
+      "v2_Prec": 0.8696,
+      "v3_Prec": 0.9524,
+      "v2_Rec": 1.0,
+      "v3_Rec": 1.0,
+      "v2_F1": 0.9302,
+      "v3_F1": 0.9756,
+      "v2_FP": 3,
+      "v3_FP": 1,
+      "v2_FN": 0,
+      "v3_FN": 0
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.3,
+      "accuracy": 0.9697,
+      "precision": 0.9519,
+      "recall": 0.99,
+      "f1_score": 0.9706,
+      "fp": 5,
+      "fn": 1
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.9697,
+      "precision": 0.9608,
+      "recall": 0.98,
+      "f1_score": 0.9703,
+      "fp": 4,
+      "fn": 2
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.9798,
+      "precision": 0.98,
+      "recall": 0.98,
+      "f1_score": 0.98,
+      "fp": 2,
+      "fn": 2
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.9646,
+      "precision": 0.9895,
+      "recall": 0.94,
+      "f1_score": 0.9641,
+      "fp": 1,
+      "fn": 6
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.9596,
+      "precision": 0.9894,
+      "recall": 0.93,
+      "f1_score": 0.9588,
+      "fp": 1,
+      "fn": 7
+    }
+  ],
+  "final_verdict": "FINAL PRODUCTION CANDIDATE APPROVED",
+  "verdict_code": "A. Model v3 is approved as the final production candidate."
+}

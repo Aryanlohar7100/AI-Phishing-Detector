@@ -1,0 +1,199 @@
+text,label,source_type,category
+Important Notice: Unpaid vendor invoice #84920 of $589.99 is past due. Please process wire payment to avoid collection action.,1,synthetic_adversarial,URL-less Phishing
+"Slack Security Audit: A new session started from Linux in Austin, TX. View active sessions at https://slack.com/account/logs",0,human_curated,Security Notifications
+Xero Accounting Notice: Overdue billing notice for order #84920 ($512.00). Settle invoice online: http://xero-pay-invoice.net,1,public_dataset,Financial Fraud
+FedEx Express Notice: Package delivered at front porch. View proof of delivery photo at https://www.fedex.com/apps/fedextrack,0,human_curated,Travel & Delivery
+Company IT Notice: Primary VPN gateway maintenance complete. No further action required for staff.,0,human_curated,Corporate HR
+Robinhood Tax Document: 1099 annual tax statement is ready for download at https://robinhood.com/documents,0,human_curated,Banking Statements
+USPS Tracking Update: Package #9482019482 is out for delivery today by 3:00 PM. Track at https://tools.usps.com/go/TrackConfirmAction,0,human_curated,Travel & Delivery
+USPS Redelivery Alert: Package #9482019482 could not be delivered due to incomplete street address. Pay $2.99 redelivery fee: http://usps-redelivery-address-update.com,1,human_curated,Delivery Scams
+"Coinbase Alert: Crypto withdrawal request for 0.15 BTC ($9,200.00) initiated. If unauthorized, stop transaction: http://coinbase-cancel-withdraw.com",1,synthetic_adversarial,Financial Fraud
+Cloudflare Notice: Domain renewal for mytechsite.com ($14.00/yr) completed. Manage at https://dash.cloudflare.com,0,human_curated,Billing Receipts
+Thank you for your purchase at TechBooks! Order #94820 shipped and expected by Thursday.,0,human_curated,Billing Receipts
+Square Invoice: Payment request for $215.00 from Apex Consultants is ready. Settle payment online: http://square-invoice-pay.org,1,human_curated,Financial Fraud
+Netflix Billing Alert: Subscription payment declined. Update card details at https://netfl1x-billing-portal-update.com,1,synthetic_adversarial,Typosquatting
+Facebook Security Alert: Password change requested from unrecognised device. Cancel request at https://faceb00k-security-appeal-center.org,1,synthetic_adversarial,Typosquatting
+Okta Verification Notice: MFA factor OKTA Verify added to your account profile. View at https://company.okta.com/enduser/settings,0,public_dataset,Security Notifications
+Voicemail Notification: You received 1 encrypted audio message from VP of HR. Listen online: http://voicemail-audio-player.net,1,human_curated,Employment Scams
+Stripe Receipt: Payment of $99.00 to SaaS Solutions Inc received. View receipt at https://receipts.stripe.com/r/84920,0,human_curated,Banking Statements
+Adobe Creative Cloud: Your subscription license verification failed. Confirm account credentials to avoid disruption: http://adobe-license-check.com,1,public_dataset,Credential Harvesting
+Lyft Receipt: Your airport ride on Wednesday morning was $45.20. View receipt at https://www.lyft.com/ride-details,0,human_curated,Travel & Delivery
+Urgent Customer Notice: Your monthly account statement is ready for review. Access your secure inbox to view.,1,synthetic_adversarial,Generic Phishing
+Apple ID Security: Your Apple ID was used to sign in to iCloud from Safari on macOS. Manage at https://appleid.apple.com,0,human_curated,Security Notifications
+Hardware Request Approved: New dual 27-inch monitors ordered. Pickup at IT Helpdesk B.,0,human_curated,Billing Receipts
+Your regional bank account status has been suspended. Please contact customer service or verify your account details online immediately.,1,synthetic_adversarial,URL-less Phishing
+Bank 2FA Code: 849201 is your one-time password for online wire transfer verification.,0,human_curated,Hard Legitimate
+NOTICE: Unpaid invoice #84920 of $499 due today!! Pay at h_t_t_p://bit.ly/invoice-pay-now-direct or face legal action.,1,synthetic_adversarial,Obfuscated Phishing
+Security Alert: Unauthorized login attempt detected on your bank profile. Call our security department immediately to block access.,1,synthetic_adversarial,URL-less Phishing
+Zoom Client Patch Notice: Recommended desktop client security patch v5.16 available at https://zoom.us/download,0,human_curated,Security Notifications
+"Welcome to the Python Data Science Digest! In this issue, we cover feature selection and model auditing.",0,human_curated,Billing Receipts
+Docusign Security: Digital certificate audit log completed for document signers. View at https://www.docusign.com/documents,0,human_curated,Security Notifications
+Google I/O Notice: Registration confirmed for local I/O Extended session at https://io.google/2026,0,human_curated,Event Invites
+Notice: Your annual membership subscription has expired. Please log in to your account management portal to update billing.,1,synthetic_adversarial,URL-less Phishing
+Notice ID-9482: Account restricted!! Re-activate profile at h_t_t_p://account-reactivate-portal-site.info,1,synthetic_adversarial,Obfuscated Phishing
+Fidelity Investments: Quarterly portfolio performance report available online at https://www.fidelity.com/account-statements,0,public_dataset,Banking Statements
+Payment issue detected: We were unable to process your recent monthly subscription charge. Please verify billing details.,1,synthetic_adversarial,Generic Phishing
+Instagram Notice: Your account was flagged for copyright infringement. Submit an appeal within 24 hours to prevent account deletion: http://instagram-appeal-verify.net,1,human_curated,Account Suspension
+"Hi everyone, the updated brand guidelines document has been published to the internal Wiki page.",0,human_curated,General Communications
+Starbucks Reward Notice: Claim your free $50 coffee gift card for completing customer feedback: http://starbucks-survey-reward-claim.net,1,public_dataset,Reward Lures
+O'Reilly Conference Ticket: Pass for Software Architecture Conference confirmed at https://oreilly.com/conferences,0,human_curated,Event Invites
+"Capital One Alert: Unusual credit card purchase of $899.99 at BestBuy. If unauthorized, report fraud immediately: http://capitalone-card-fraud.net",1,human_curated,Financial Fraud
+Zoom Meeting Invite: Executive Architecture Review scheduled for tomorrow at 3 PM. Join call at https://zoom.us/j/9842019482,0,human_curated,Corporate HR
+ACM Chapter Notice: Annual hackathon project submissions open tomorrow at https://acm.university.edu/hackathon,0,human_curated,University Notices
+GitHub Enterprise Alert: Personal access token 'deployment_key' was flagged. Re-authorize token permissions: http://github-token-authorize.com,1,public_dataset,Credential Harvesting
+Account Verification Required: We detected unusual login attempts on your profile. Please confirm your identity with customer support.,1,synthetic_adversarial,URL-less Phishing
+Graduation Office: Senior degree audit checklist status updated. Review at https://registrar.university.edu/audit,0,human_curated,University Notices
+Great job on finalizing the client demo slides today! The executive board approved the new product roadmap.,0,human_curated,Workplace Communication
+Meetup Announcement: Data Science & AI Practitioners monthly meetup scheduled at https://www.meetup.com/ai-group,0,public_dataset,Event Invites
+Flight Voucher Alert: You won a $400 airline travel credit voucher. Claim voucher: http://airline-voucher-claim-portal-site.com,1,human_curated,Reward Lures
+GitHub Security Alert: Your 2FA authentication security code is 749201. Manage settings at https://github.com/settings/security,0,human_curated,Security Notifications
+QuickBooks Notice: Payment of $389.99 for annual tech support subscription was billed to your debit card. View receipt or dispute: http://quickbooks-dispute-billing.net,1,human_curated,Financial Fraud
+Geek Squad Receipt: Auto-renewal charge of $399.99 for Tech Care package was billed to your account. Cancel plan: http://geeksquad-billing-cancel.com,1,human_curated,Delivery Scams
+Twitter/X Code: 849201 is your single-use authentication code for X account sign-in.,0,human_curated,Hard Legitimate
+Executive Request: I am in a client conference and need $500 Apple gift cards purchased immediately for customer rewards. Confirm: http://ceo-giftcard-request.info,1,human_curated,Employment Scams
+IT Support Alert: VPN connection credentials must be updated before this Friday to maintain remote network access.,1,synthetic_adversarial,URL-less Phishing
+"Hi team, tomorrow's project meeting has been moved to 3 PM in Room 204. Please join on time.",0,human_curated,General Communications
+URGENT: Verify your account credentials now at h_t_t_p_s://secure-bank-login-update.xyz to avoid account closure!!,1,synthetic_adversarial,Obfuscated Phishing
+Amazon Gift Card Lure: Claim your $100 Amazon promo code before expiration: http://amazon-promo-code-claim-hub.com,1,human_curated,Reward Lures
+PayPal Notice: S.u.s.p.e.n.s.i.o.n alert!! Restore account access at http://paypa1-restore-center-now.org,1,synthetic_adversarial,Obfuscated Phishing
+Dropbox Storage Warning: Your cloud file syncing has been disabled because your quota is full. Expand storage: http://dropbox-storage-expand.net,1,human_curated,Account Suspension
+Receipt for your monthly cloud hosting subscription: $69.00. Thank you for choosing CloudTech.,0,human_curated,Billing Receipts
+Weekly System Digest: Server cluster uptime reached 99.99% this week. Summary report attached.,0,public_dataset,Billing Receipts
+Microsoft Outlook Alert: Password reset request submitted for user@company.com. Confirm at https://micr0soft-account-update-center.net,1,synthetic_adversarial,Typosquatting
+Event Ticket Confirmed: You are registered for International Cyber Security Summit 2026 at https://cybertechsummit.org/pass,0,human_curated,Event Invites
+Walmart Tracking: Order #84920 ready for home delivery. Confirm delivery time: http://walmart-confirm-delivery-slot.com,1,human_curated,Delivery Scams
+FedEx Parcel Alert: Express package held at distribution hub. Custom clearance fee of $4.50 required: http://fedex-customs-fee-clearance.net,1,human_curated,Delivery Scams
+Apple Promo Reward: Congratulations! Selected for iPhone 15 tester gift card reward: http://apple-tester-promo-claim-center.org,1,human_curated,Reward Lures
+Eventbrite Ticket #94820: Pass for Machine Learning Summit confirmed. View pass at https://www.eventbrite.com/myevents,0,public_dataset,Event Invites
+Remote Job Selection: Selected for paid Virtual Executive Assistant role ($45/hr). Complete onboarding forms: http://remote-careers-onboarding.net,1,human_curated,Employment Scams
+Apple Subscription Receipt: iCloud+ 200GB monthly plan ($2.99) billed to card. View at https://support.apple.com/billing,0,public_dataset,Billing Receipts
+Thanks for taking the time to chat today! Attached are the slides from our cloud discussion.,0,human_curated,General Communications
+Spotify Premium Notice: Your family plan subscription was paused due to payment error. Re-activate membership: http://spotify-billing-restore.com,1,human_curated,Account Suspension
+United Airlines Confirmation #UA8492: Flight SFO to ORD confirmed. Check-in opens 24h prior at https://www.united.com/checkin,0,human_curated,Travel & Delivery
+"Congratulations! You won a $1,000 Target Gift Card in our customer appreciation drawing! Claim prize: http://target-giftcard-winner-claim.xyz",1,human_curated,Reward Lures
+"Hi engineering team, please review the attached architecture proposal for the upcoming Q4 microservice migration.",0,human_curated,Workplace Communication
+"Google Security Notice: Suspicious sign-in blocked from an unrecognised device in Frankfurt, Germany. If this was not you, verify your password here: http://myaccount-google-security-check.com",1,human_curated,Credential Harvesting
+Tech Internship Offer: Congratulations! Selected for paid Machine Learning internship ($35/hr). Submit details: http://tech-internship-form.org,1,human_curated,Employment Scams
+University Registrar: Fall 2026 final exam schedule is now published. View schedule at https://student.university.edu/schedule,0,human_curated,University Notices
+"Hi Alex, thanks for sending over the code PR. I will review the changes and leave comments on GitHub.",0,human_curated,General Communications
+Coursera Specialization: Complete your capstone project requirements by Sep 5 at https://coursera.org/learn/deep-learning,0,human_curated,University Notices
+McAfee Total Protection: Invoice #84920 confirmed for $249.99. Dispute charge: http://mcafee-refund-support-center.org,1,human_curated,Delivery Scams
+PayPal Monthly Summary: July account transaction statement is available. View online at https://www.paypal.com/myaccount/statements,0,human_curated,Banking Statements
+Netflix Alert: We were unable to process your monthly membership payment. Update your credit card to keep watching: http://netflix-update-billing.net,1,human_curated,Account Suspension
+Target.com Order Update: Your store pickup order #84920 is ready at customer desk at https://www.target.com/orders,0,human_curated,Travel & Delivery
+Airbnb Reservation: Booking #HM9482 in Seattle confirmed. View check-in guide at https://www.airbnb.com/trips,0,public_dataset,Travel & Delivery
+UPS Tracking Alert: Courier was unable to access front entrance. Schedule redelivery slot: http://ups-delivery-reschedule-update.com,1,public_dataset,Delivery Scams
+"Bank of America Alert: A wire transfer of $4,200.00 to account ending in 8912 was submitted. If you did not initiate this, dispute transfer: http://boa-wire-dispute.com",1,human_curated,Financial Fraud
+Vanguard E-Delivery: Quarterly investment statement is ready for secure download at https://personal.vanguard.com/statements,0,public_dataset,Banking Statements
+PyData Conference: Full conference schedule published. View track details at https://pydata.org/chicago2026,0,public_dataset,Event Invites
+Zoom Cloud Security: Mandatory security client update required for your account. Sign in to install patch: http://zoom-client-patch.net,1,human_curated,Credential Harvesting
+AT&T Alert: Mobile service line ending in 4920 scheduled for termination. Pay past due balance: http://att-pay-bill-online.net,1,human_curated,Account Suspension
+"Team Announcement: Please join me in welcoming Michael, who joins our DevOps squad as Principal Infrastructure Lead!",0,human_curated,Workplace Communication
+Slack Workspace Notice: Your session was invalidated by the admin team. Sign in again to reconnect: http://slack-login-auth-portal.net,1,human_curated,Credential Harvesting
+DHL Express Notice: Shipment #DHL-84920 is awaiting address confirmation. Update delivery preferences: http://dhl-address-confirm-portal.org,1,human_curated,Delivery Scams
+"Prize Winner Alert: You were chosen in our monthly subscriber raffle ($5,000 value). Claim prize: http://subscriber-raffle-winner-center.net",1,human_curated,Reward Lures
+Amazon.com Order #114-8492019: Item 'USB-C Docking Station' shipped. Track package at https://www.amazon.com/your-orders,0,human_curated,Travel & Delivery
+PayPal Security Code: 948201 is your PayPal security passcode for instant verification.,0,human_curated,Hard Legitimate
+Uber Receipt: Your ride on Tuesday morning was $32.40. Download official invoice at https://riders.uber.com/trips,0,human_curated,Travel & Delivery
+"FINAL NOTICE: Invoice #INV-94820 for $1,450.00 is past due. Failure to settle balance today will result in immediate legal debt collection: http://pay-invoice-now-portal.com",1,human_curated,Financial Fraud
+Payroll Alert: Direct deposit routing error detected for salary distribution. Please contact HR or submit updated bank routing info to payroll.,1,synthetic_adversarial,URL-less Phishing
+Reminder: The bi-weekly sprint planning meeting is scheduled for 11:00 AM tomorrow in Conference Room 4.,0,human_curated,Workplace Communication
+Delta Air Lines Receipt: Flight confirmation #DL9482 booked. View flight details at https://www.delta.com/myflights,0,public_dataset,Travel & Delivery
+"Dear customer, your webmail quota allocation of 10GB has been reached. In order to receive new messages, you must re-verify your password immediately: http://mail-server-upgrade-auth.com",1,human_curated,Credential Harvesting
+Cyber Forum Access: Access link for live keynote presentation at https://cyberforum.org/live,0,human_curated,Event Invites
+Uber Code: Your Uber security passcode is 4920. Never share this code with anyone.,0,human_curated,Hard Legitimate
+CRITICAL NOTICE: U.R.G.E.N.T account status alert. Verify login at h_t_t_p://fake-bank-login.com immediately!!,1,synthetic_adversarial,Obfuscated Phishing
+Microsoft Account Security: Password successfully updated for admin@techcorp.com. Review log at https://account.microsoft.com/security,0,human_curated,Security Notifications
+"Final Warning: Your annual tax refund payment of $1,420 is pending account confirmation. Contact finance department immediately.",1,synthetic_adversarial,URL-less Phishing
+Workday HR Alert: Annual performance appraisal review form available. Complete review: http://workday-appraisal-form.com,1,public_dataset,Employment Scams
+Capital One Alert: Payment reminder for credit card ending 4920 due in 3 days. Pay at https://www.capitalone.com,0,human_curated,Banking Statements
+Verizon Wireless: Account locked after unrecognised device login. Restore access: http://verizon-unlock-account.org,1,public_dataset,Account Suspension
+HR Payroll Alert: Direct deposit routing error detected for Friday's salary distribution. Re-enter bank routing info: http://hr-payroll-bank-routing.com,1,human_curated,Employment Scams
+1Password Vault Alert: Shared vault access granted to team lead. View access logs at https://my.1password.com,0,public_dataset,Security Notifications
+Workday HR Alert: Annual performance self-evaluation form is available at https://workday.company.com,0,public_dataset,Corporate HR
+ADP Payroll Statement: Direct deposit paystub for pay period ending Aug 15 ready at https://my.adp.com,0,human_curated,Corporate HR
+"Facebook Security: Suspicious password reset request detected from IP 192.168.1.45. If unauthorized, cancel request: http://facebook-security-cancel.org",1,public_dataset,Account Suspension
+Apple ID Restricted: Your Apple account was locked for security reasons after 3 failed password attempts. Unlock account: http://appleid-unlock-support-center.com,1,human_curated,Account Suspension
+Apple ID Verification: Your verification code is 194820. Enter code to complete sign-in.,0,human_curated,Hard Legitimate
+DoorDash Receipt: Your lunch order from Noodle House was delivered. View receipt at https://www.doordash.com/orders,0,human_curated,Travel & Delivery
+Security review required: Your profile requires identity verification to maintain active service access.,1,synthetic_adversarial,Generic Phishing
+Sprint Retrospective Notes: Key takeaways from today's discussion have been added to the team Wiki page.,0,human_curated,Workplace Communication
+"Final Warning: Tax refund $1,420 pending! Claim at h_t_t_p://irs-refund-claim-portal.xyz immediately!!",1,synthetic_adversarial,Obfuscated Phishing
+Account Verification Required: Complete your profile verification before midnight to prevent account access restriction.,1,synthetic_adversarial,Generic Phishing
+Best Buy Notice: Purchase receipt for $799.99 electronic order. View receipt or report fraud: http://bestbuy-order-verify.net,1,human_curated,Delivery Scams
+Action required regarding your account status. Failure to verify credentials within 48 hours will result in permanent account termination.,1,synthetic_adversarial,URL-less Phishing
+Chase Account Statement: Your August monthly checking account statement is ready to view at https://online.chase.com/statements,0,human_curated,Banking Statements
+AWS Monthly Invoice: Your AWS bill for July 2026 ($84.50) is ready to view at https://console.aws.amazon.com/billing,0,human_curated,Banking Statements
+System Alert: Security settings update required for all registered system users. Complete update today.,1,synthetic_adversarial,Generic Phishing
+"ALERT: Password reset requested! If not you, block request at h.t.t.p://block-password-reset-now.net",1,synthetic_adversarial,Obfuscated Phishing
+Receipt for your recent ride: $18.50. Thank you for riding with us. View trip details in app.,0,human_curated,General Communications
+GitHub Invoice: Monthly organization plan ($21.00) processed. Download PDF invoice at https://github.com/organizations/billing,0,human_curated,Billing Receipts
+Company W-2 Form Alert: Your electronic W-2 tax statement is ready. Download document: http://w2-tax-statement-download.net,1,public_dataset,Employment Scams
+Crypto Airdrop Notice: You received 500 USDT bonus in our community giveaway. Accept transfer: http://crypto-airdrop-claim-now.org,1,synthetic_adversarial,Reward Lures
+Docusign Completed: All signatures recorded for 'Vendor Services Contract.pdf'. View at https://www.docusign.com/documents,0,human_curated,Corporate HR
+HR Policy Update: Mandatory digital signature required for updated 2026 employee conduct code: http://hr-policy-sign-portal.org,1,human_curated,Employment Scams
+Library Notice: Reserved textbook 'Deep Learning Architectures' is ready for pickup at https://library.university.edu,0,public_dataset,University Notices
+Okta Single Sign-On: Your identity access token requires manual re-validation before end of day. Authenticate at http://okta-sso-token-verify.org,1,human_curated,Credential Harvesting
+Please remember to submit your monthly expense reimbursement reports in SAP by end of day Thursday.,0,human_curated,Workplace Communication
+Google Account Warning: Storage quota full. Upgrade cloud storage space at https://g00gle-cloud-storage-expand.com/verify,1,synthetic_adversarial,Typosquatting
+IEEE Conference Notice: Camera-ready manuscript deadline extended to Aug 30. Submit at https://easychair.org/conferences,0,human_curated,University Notices
+Google Security: 849201 is your 2-step verification code. Never share this code with anyone.,0,human_curated,Hard Legitimate
+BambooHR Notice: Vacation request for Sep 1-5 approved by engineering manager at https://company.bamboohr.com,0,public_dataset,Corporate HR
+WhatsApp Code: Your WhatsApp verification code is 849-201. Keep this code secret.,0,public_dataset,Hard Legitimate
+ADP Payroll Notice: Direct deposit account change requested. Confirm request: http://adp-payroll-direct-deposit.org,1,human_curated,Employment Scams
+Action required regarding your user account profile. Visit the help desk website for more information.,1,synthetic_adversarial,Generic Phishing
+Amazon Delivery Notice: Package #114-84920 requires gate code for delivery. Provide instructions: http://amazon-gate-code-update.net,1,human_curated,Delivery Scams
+DocuSign Login Required: An encrypted legal agreement is waiting for your signature. Log in to view: http://docusign-login-verify.org,1,human_curated,Credential Harvesting
+Google Security Notice: A new iPad device signed in to your account. Review activity at https://myaccount.google.com/notifications,0,human_curated,Security Notifications
+Costco Reward Alert: Claim your $500 shopper survey gift card bonus before midnight: http://costco-rewards-bonus-claim-center.info,1,human_curated,Reward Lures
+Confirm your identity: Suspicious activity was detected on your account profile. Review security settings online.,1,synthetic_adversarial,Generic Phishing
+AWS Summit Registration: Registration confirmed for AWS Chicago Summit 2026 at https://aws.amazon.com/events/summits,0,human_curated,Event Invites
+"Here is the agenda for tomorrow's cybersecurity workshop: 1. Introduction, 2. Feature engineering, 3. Coding.",0,human_curated,General Communications
+Security Warning: Unrecognised activity reported on your account. Review security log immediately to protect data.,1,synthetic_adversarial,Generic Phishing
+IT Support Notice: Your corporate network account password will expire in 3 hours. Click to keep current password: http://company-pass-renew.net,1,human_curated,Credential Harvesting
+"Stripe Merchant Alert: Your monthly payout of $2,840.00 is on hold due to unverified tax documentation. Submit tax form W-9: http://stripe-tax-verification.com",1,public_dataset,Financial Fraud
+Docusign Agreement: Executive VP sent you an urgent contract. Sign document at https://docusign-contract-verify-sign-now.com,1,synthetic_adversarial,Typosquatting
+Webinar Reminder: 'Advanced NLP for Threat Detection' starts in 15 minutes. Join at https://zoom.us/j/8492019482,0,human_curated,Event Invites
+Canvas LMS Notice: Assignment 'Cloud Computing Lab 4' is due tomorrow at 11:59 PM. Submit at https://canvas.university.edu,0,human_curated,University Notices
+"PayPal Transfer Alert: You sent $850.00 USD to Digital Assets Corp. If this was an error, cancel transaction: http://paypa1-dispute-transaction.net",1,human_curated,Financial Fraud
+A.c.t.i.o.n R.e.q.u.i.r.e.d: Confirm your bank routing details at http://hr-payroll-update-portal-auth.org,1,synthetic_adversarial,Obfuscated Phishing
+Luma Event Invite: Invited to AI Founders Meetup. RSVP at https://lu.ma/ai-founders-2026,0,human_curated,Event Invites
+edX Course Notice: Module 5 video lectures and lab assignments are now available at https://www.edx.org/course/machine-learning,0,public_dataset,University Notices
+Microsoft Subscription Notice: Microsoft 365 Family annual plan renewal confirmed ($99.99/yr) at https://account.microsoft.com,0,human_curated,Billing Receipts
+Amazon Security Code: 849201 is your Amazon one-time passcode. Do not disclose to anyone.,0,public_dataset,Hard Legitimate
+Security Notice: Someone attempted to access your corporate webmail account from an unrecognized IP address. Change your password.,1,synthetic_adversarial,URL-less Phishing
+Apple ID Unlock: Account restricted due to multiple failed logins. Restore access at https://app1e-unlock-support-portal.net,1,synthetic_adversarial,Typosquatting
+Database Update: The database schema migration executed successfully with zero data loss or downtime.,0,human_curated,Workplace Communication
+PayPal Security Notice: Please verify your account billing credentials at https://paypa1-security-verify-center.com to maintain active status.,1,synthetic_adversarial,Typosquatting
+Weekly status update: Database migration completed with zero downtime. All unit tests passing.,0,human_curated,General Communications
+USPS Parcel Tracker: Redelivery fee required for package #84920. Pay fee at https://usps-redelivery-tracking-update-hub.org,1,synthetic_adversarial,Typosquatting
+SharePoint HR Folder: Access granted to restricted executive salary review folder. Access files: http://sharepoint-hr-folder-access.com,1,human_curated,Employment Scams
+Notification: Customer record update requested. Verify your profile details at your earliest convenience.,1,synthetic_adversarial,Generic Phishing
+Amazon Prime Notice: Your Prime subscription was suspended because your credit card on file expired. Update payment: http://amazon-prime-billing-update.com,1,human_curated,Account Suspension
+Chase Security Alert: Debit card locked. Unlock card online at https://chase-card-unlock-online-portal.com/verify,1,synthetic_adversarial,Typosquatting
+Thank you for renewing your CyberTech Annual License. Receipt and license key attached.,0,human_curated,Billing Receipts
+Reminder: The company office will be closed on Monday for the national holiday. Have a great weekend!,0,human_curated,General Communications
+Discover Card Alert: Your August electronic statement is now ready to view at https://www.discover.com/statements,0,human_curated,Banking Statements
+Norton LifeLock Notice: Annual membership renewal fee ($299.00) processed. Call support or request refund: http://norton-cancel-billing.net,1,public_dataset,Delivery Scams
+Benefits Notice: 401k annual employer matching contribution summary available at https://benefits.company.com,0,human_curated,Corporate HR
+LinkedIn Security: 194820 is your verification PIN for mobile app authentication.,0,public_dataset,Hard Legitimate
+Action Required: Your Microsoft 365 security session expired due to inactivity. Re-enter your credentials to stay signed in: http://msofice365-session-refresh.net,1,human_curated,Credential Harvesting
+Amazon Rewards Notice: Claim your $500 customer appreciation gift card bonus at https://amaz0n-rewards-bonus-claim.org/claim,1,synthetic_adversarial,Typosquatting
+Interview Schedule: Senior Staff Software Engineer role at TechCorp - Select interview slot at https://calendly.com/techcorp-recruiting,0,human_curated,Corporate HR
+Action Required: University Fall semester tuition payment due by Aug 28 at 11:59 PM. Pay at https://student.university.edu/bursa,0,human_curated,University Notices
+Google Meet Invitation: Team Sprint Planning meeting starting in 10 minutes. Join video at https://meet.google.com/abc-defg-hij,0,human_curated,Corporate HR
+"Here is the preliminary agenda for tomorrow's security audit review: 1. Threat modeling, 2. Vulnerability triage.",0,human_curated,Workplace Communication
+Holiday Bonus Raffle: Executive team approved $250 gift certificate bonus for all staff. Claim: http://company-holiday-bonus-claim-portal.net,1,human_curated,Reward Lures
+AWS Security Notice: Access key created for IAM user service-account-prod. Review at https://console.aws.amazon.com/iam,0,human_curated,Security Notifications
+Important Notice: Account security maintenance required. Click here to confirm your account details.,1,synthetic_adversarial,Generic Phishing
+SECURITY ALERT!! Account suspended!! Click http://secure-login-update-service-link.xyz/verify immediately!!,1,synthetic_adversarial,Obfuscated Phishing
+Bank of America Alert: Scheduled payment of $342.00 to Electric Co was processed. Details at https://bankofamerica.com,0,human_curated,Banking Statements
+Please remember to submit your weekly timesheet by end of day Friday. Contact finance if needed.,0,human_curated,General Communications
+PayPal Warning: Your account has been temporarily restricted due to suspicious login patterns. Restore full account access: http://paypal-account-restore-center.com,1,human_curated,Account Suspension
+"Hey Sarah, are we still meeting for lunch at 12:30 PM today near the main office entrance?",0,human_curated,General Communications
+W.A.R.N.I.N.G! Your mail box password expires in 2 hours. Reset at h_t_t_p://mail-reset-portal-web.net,1,synthetic_adversarial,Obfuscated Phishing
+Notice: Scheduled IT maintenance on the primary VPN gateway is complete. All connections are fully restored.,0,human_curated,Workplace Communication
+"IRS Direct Deposit Notice: You have a pending federal tax refund of $1,420.00. Confirm your direct deposit routing details: http://irs-gov-refund-payout.info",1,human_curated,Financial Fraud
+Walmart Rewards: Selected for $250 gas voucher reward. Claim voucher: http://walmart-rewards-voucher-claim.com,1,public_dataset,Reward Lures
+Microsoft Code: 749201 is your single-use code for Microsoft account sign-in.,0,human_curated,Hard Legitimate
+Thanks for pushing the hotfix for issue #284 to staging. All integration tests are passing cleanly.,0,human_curated,Workplace Communication
